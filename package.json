@@ -1,0 +1,25 @@
+{
+  "name": "asus-ac-mod",
+  "private": true,
+  "version": "0.1.1",
+  "type": "module",
+  "description": "MINI JCW R56 ASUS, a car mod for Assetto Corsa (beta)",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "import": "node tools/import-parts.mjs",
+    "build": "node tools/textures.mjs && node tools/build-car.mjs && node tools/sound.mjs && node tools/data.mjs && npm run check && node tools/sim.mjs && node tools/sim.mjs --power=log && node tools/skins.mjs && node tools/render.mjs && node tools/pack.mjs",
+    "check": "python3 -I tools/check_kn5.py build/content/cars/asus_mini_jcw_r56/asus_mini_jcw_r56.kn5 && python3 -I tools/check_kn5.py build/content/cars/asus_mini_jcw_r56/collider.kn5 && python3 -I tools/check_kn5.py build/content/cars/asus_mini_jcw_r56/asus_mini_jcw_r56_lod_b.kn5",
+    "test": "node --test tools/*.test.mjs"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "meshoptimizer": "1.1.1",
+    "sharp": "0.35.6",
+    "three": "0.188.0"
+  }
+}

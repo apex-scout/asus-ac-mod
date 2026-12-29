@@ -1,0 +1,1300 @@
+{
+ "about": "Written by tools/textures.mjs, which exports dress() and stickers() with exactly these rules. See tools/README-textures.md.",
+ "mesh": "495236af285cf3ef",
+ "sheets": {
+  "left": {
+   "material": "EXT_Paint_L",
+   "origin": [
+    0,
+    0.99,
+    1.03
+   ],
+   "u": [
+    0,
+    0,
+    -1
+   ],
+   "v": [
+    0,
+    -1,
+    0
+   ],
+   "n": [
+    1,
+    0,
+    0
+   ],
+   "from": [
+    -0.02166,
+    0.02531
+   ],
+   "size": [
+    2.56779,
+    0.84028
+   ],
+   "triangles": 11350
+  },
+  "right": {
+   "material": "EXT_Paint_R",
+   "origin": [
+    0,
+    0.99,
+    -1.48
+   ],
+   "u": [
+    0,
+    0,
+    1
+   ],
+   "v": [
+    0,
+    -1,
+    0
+   ],
+   "n": [
+    -1,
+    0,
+    0
+   ],
+   "from": [
+    -0.02964,
+    0.02588
+   ],
+   "size": [
+    2.56126,
+    0.83972
+   ],
+   "triangles": 10337
+  },
+  "bonnet": {
+   "material": "EXT_Paint_Bonnet",
+   "origin": [
+    -0.8,
+    0,
+    0.8
+   ],
+   "u": [
+    1,
+    0,
+    0
+   ],
+   "v": [
+    0,
+    0,
+    1
+   ],
+   "n": [
+    0,
+    1,
+    0
+   ],
+   "from": [
+    -0.02523,
+    -0.01027
+   ],
+   "size": [
+    1.64502,
+    1.03703
+   ],
+   "triangles": 7698
+  },
+  "rear": {
+   "material": "EXT_Paint_Rear",
+   "origin": [
+    0.85,
+    0.63,
+    0
+   ],
+   "u": [
+    -1,
+    0,
+    0
+   ],
+   "v": [
+    0,
+    -1,
+    0
+   ],
+   "n": [
+    0,
+    0,
+    -1
+   ],
+   "from": [
+    0.05811,
+    -0.00142
+   ],
+   "size": [
+    1.58378,
+    0.32828
+   ],
+   "triangles": 3140
+  },
+  "nose": {
+   "material": "EXT_Paint_Nose",
+   "origin": [
+    -0.4576,
+    0.4772,
+    1.8661
+   ],
+   "u": [
+    0.969,
+    0.0402,
+    0.2439
+   ],
+   "v": [
+    0,
+    -0.9867,
+    0.1628
+   ],
+   "n": [
+    -0.2472,
+    0.1577,
+    0.956
+   ],
+   "from": [
+    -0.07512,
+    -0.00943
+   ],
+   "size": [
+    0.2448,
+    0.16331
+   ],
+   "triangles": 153
+  }
+ },
+ "stickers": {
+  "window_left": {
+   "part": "quarter_glass_l",
+   "origin": [
+    0.644942,
+    1.098895,
+    -0.839164
+   ],
+   "u": [
+    -0.0587,
+    -0.021,
+    -0.9981
+   ],
+   "v": [
+    0.337,
+    -0.9415,
+    0
+   ],
+   "n": [
+    0.9397,
+    0.3364,
+    -0.0623
+   ],
+   "art": [
+    0.44,
+    0.15
+   ],
+   "at": [
+    0,
+    0,
+    1024,
+    340
+   ]
+  },
+  "window_right": {
+   "part": "quarter_glass_r",
+   "origin": [
+    -0.6112683,
+    1.0948363,
+    -1.3031645
+   ],
+   "u": [
+    -0.0789,
+    0.0279,
+    0.9965
+   ],
+   "v": [
+    -0.3328,
+    -0.943,
+    0
+   ],
+   "n": [
+    -0.9397,
+    0.3316,
+    -0.0837
+   ],
+   "art": [
+    0.44,
+    0.15
+   ],
+   "at": [
+    0,
+    344,
+    1024,
+    340
+   ]
+  },
+  "track_day": {
+   "part": "windscreen",
+   "origin": [
+    0.4443,
+    1.2754,
+    0.4097
+   ],
+   "u": [
+    0.8313,
+    -0.0413,
+    -0.5542
+   ],
+   "v": [
+    0.3821,
+    -0.6817,
+    0.624
+   ],
+   "n": [
+    0.4036,
+    0.7305,
+    0.5509
+   ],
+   "art": [
+    0.105,
+    0.148
+   ],
+   "at": [
+    8,
+    692,
+    460,
+    326
+   ],
+   "turned": true
+  }
+ },
+ "materials": {
+  "EXT_Paint_L": {
+   "txDiffuse": [
+    "livery_left.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_gloss.dds",
+    2
+   ]
+  },
+  "EXT_Paint_R": {
+   "txDiffuse": [
+    "livery_right.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_gloss.dds",
+    2
+   ]
+  },
+  "EXT_Paint_Bonnet": {
+   "txDiffuse": [
+    "livery_bonnet.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_gloss.dds",
+    2
+   ]
+  },
+  "EXT_Paint_Rear": {
+   "txDiffuse": [
+    "livery_rear.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_gloss.dds",
+    2
+   ]
+  },
+  "EXT_Paint_Nose": {
+   "txDiffuse": [
+    "livery_nose.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_gloss.dds",
+    2
+   ]
+  },
+  "EXT_Paint": {
+   "txDiffuse": [
+    "paint_palette.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_gloss.dds",
+    2
+   ]
+  },
+  "EXT_Black": {
+   "txDiffuse": [
+    "black_palette.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_gloss.dds",
+    2
+   ]
+  },
+  "EXT_Rim": {
+   "txDiffuse": [
+    "rim_palette.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_gloss.dds",
+    2
+   ]
+  },
+  "EXT_Carbon": {
+   "txDiffuse": [
+    "carbon.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_gloss.dds",
+    2
+   ]
+  },
+  "EXT_Carbon_Satin": {
+   "txDiffuse": [
+    "carbon_satin.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_satin.dds",
+    2
+   ]
+  },
+  "EXT_Carbon_Dark": {
+   "txDiffuse": [
+    "carbon_dark.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_matte.dds",
+    2
+   ]
+  },
+  "EXT_Lamp_Prism": {
+   "txDiffuse": [
+    "lens_prism.dds",
+    0
+   ]
+  },
+  "EXT_Plastic": {
+   "txDiffuse": [
+    "ext_palette.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_matte.dds",
+    2
+   ]
+  },
+  "EXT_Metal": {
+   "txDiffuse": [
+    "ext_palette.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_gloss.dds",
+    2
+   ]
+  },
+  "EXT_Enamel": {
+   "txDiffuse": [
+    "ext_palette.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_satin.dds",
+    2
+   ]
+  },
+  "EXT_Lamp": {
+   "txDiffuse": [
+    "ext_palette.dds",
+    0
+   ]
+  },
+  "EXT_Glass": {
+   "txDiffuse": [
+    "glass_palette.dds",
+    0
+   ]
+  },
+  "EXT_Glass_Tint": {
+   "txDiffuse": [
+    "glass_palette.dds",
+    0
+   ]
+  },
+  "EXT_Glass_Lamps": {
+   "txDiffuse": [
+    "glass_palette.dds",
+    0
+   ]
+  },
+  "EXT_Plate": {
+   "txDiffuse": [
+    "plate.dds",
+    0
+   ]
+  },
+  "EXT_Sticker": {
+   "txDiffuse": [
+    "stickers.dds",
+    0
+   ]
+  },
+  "EXT_Sticker_Back": {
+   "txDiffuse": [
+    "stickers_back.dds",
+    0
+   ]
+  },
+  "INT_Paint": {
+   "txDiffuse": [
+    "int_palette.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_satin.dds",
+    2
+   ]
+  },
+  "INT_Plastic": {
+   "txDiffuse": [
+    "int_palette.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_matte.dds",
+    2
+   ]
+  },
+  "INT_Cloth": {
+   "txDiffuse": [
+    "int_palette.dds",
+    0
+   ],
+   "txNormal": [
+    "flat_nm.dds",
+    1
+   ],
+   "txMaps": [
+    "maps_matte.dds",
+    2
+   ]
+  },
+  "INT_Dial": {
+   "txDiffuse": [
+    "int_palette.dds",
+    0
+   ]
+  },
+  "INT_Glass": {
+   "txDiffuse": [
+    "glass_palette.dds",
+    0
+   ]
+  },
+  "Mirror": {
+   "txDiffuse": [
+    "mirror.dds",
+    0
+   ]
+  }
+ },
+ "skin": {
+  "name": "00_asus_livery",
+  "files": [
+   "livery_left.dds",
+   "livery_right.dds",
+   "livery_bonnet.dds",
+   "livery_rear.dds",
+   "livery_nose.dds",
+   "stickers.dds",
+   "stickers_back.dds"
+  ]
+ },
+ "palettes": {
+  "paint_palette": {
+   "paint": {
+    "v": 0.125,
+    "colour": "#e4e1d5"
+   }
+  },
+  "black_palette": {
+   "gloss_black": {
+    "v": 0.125,
+    "colour": "#08090a"
+   },
+   "paint_black": {
+    "v": 0.375,
+    "colour": "#08090a"
+   },
+   "carbon": {
+    "v": 0.625,
+    "colour": "#161617"
+   }
+  },
+  "rim_palette": {
+   "rim_inner": {
+    "v": 0.125,
+    "colour": "#2a2521"
+   },
+   "rim": {
+    "v": 0.375,
+    "colour": "#494847"
+   }
+  },
+  "ext_palette": {
+   "vent_l:interior": {
+    "v": 0.003906,
+    "colour": "#020202"
+   },
+   "vent_r:interior": {
+    "v": 0.011719,
+    "colour": "#020202"
+   },
+   "lamp_head_disc": {
+    "v": 0.019531,
+    "colour": "#030304"
+   },
+   "lamp_head_black": {
+    "v": 0.027344,
+    "colour": "#040405"
+   },
+   "lamp_tail_black": {
+    "v": 0.035156,
+    "colour": "#040405"
+   },
+   "windscreen:black_plastic": {
+    "v": 0.042969,
+    "colour": "#050506"
+   },
+   "cowl:interior": {
+    "v": 0.050781,
+    "colour": "#060606"
+   },
+   "scoop:interior": {
+    "v": 0.058594,
+    "colour": "#060606"
+   },
+   "grime": {
+    "v": 0.066406,
+    "colour": "#120e0b"
+   },
+   "lamp_tail_dark": {
+    "v": 0.074219,
+    "colour": "#28060b"
+   },
+   "plate_black": {
+    "v": 0.082031,
+    "colour": "#101113"
+   },
+   "washer_jet_l:black_plastic": {
+    "v": 0.089844,
+    "colour": "#111113"
+   },
+   "washer_jet_r:black_plastic": {
+    "v": 0.097656,
+    "colour": "#111113"
+   },
+   "interior": {
+    "v": 0.105469,
+    "colour": "#161617"
+   },
+   "rubber": {
+    "v": 0.113281,
+    "colour": "#161617"
+   },
+   "liner_felt": {
+    "v": 0.121094,
+    "colour": "#161618"
+   },
+   "wipers:black_plastic": {
+    "v": 0.128906,
+    "colour": "#17171a"
+   },
+   "lamp_tail_deep": {
+    "v": 0.136719,
+    "colour": "#420509"
+   },
+   "lamp_tail_wine": {
+    "v": 0.144531,
+    "colour": "#3d0814"
+   },
+   "cowl:black_plastic": {
+    "v": 0.152344,
+    "colour": "#1d1d20"
+   },
+   "black_plastic": {
+    "v": 0.160156,
+    "colour": "#1e1e21"
+   },
+   "hose_black": {
+    "v": 0.167969,
+    "colour": "#201f1f"
+   },
+   "lamp_tail_red": {
+    "v": 0.175781,
+    "colour": "#540917"
+   },
+   "lamp_tail_spark": {
+    "v": 0.183594,
+    "colour": "#5d0713"
+   },
+   "gap_shade": {
+    "v": 0.191406,
+    "colour": "#26221d"
+   },
+   "windscreen:interior": {
+    "v": 0.199219,
+    "colour": "#242321"
+   },
+   "cooler_dark": {
+    "v": 0.207031,
+    "colour": "#262524"
+   },
+   "rust": {
+    "v": 0.214844,
+    "colour": "#32211a"
+   },
+   "anodised_red": {
+    "v": 0.222656,
+    "colour": "#730818"
+   },
+   "grille_flank": {
+    "v": 0.230469,
+    "colour": "#2a2b2c"
+   },
+   "lamp_fog_frame": {
+    "v": 0.238281,
+    "colour": "#2b2b2f"
+   },
+   "hat": {
+    "v": 0.246094,
+    "colour": "#2e2c2a"
+   },
+   "lamp_tail_block": {
+    "v": 0.253906,
+    "colour": "#780c16"
+   },
+   "lamp_fog_red": {
+    "v": 0.261719,
+    "colour": "#7f0918"
+   },
+   "lamp_tail_smoke": {
+    "v": 0.269531,
+    "colour": "#2c2f34"
+   },
+   "lamp_fog_cup_red": {
+    "v": 0.277344,
+    "colour": "#850916"
+   },
+   "arch_front_l:black_plastic": {
+    "v": 0.285156,
+    "colour": "#2f3032"
+   },
+   "arch_front_r:black_plastic": {
+    "v": 0.292969,
+    "colour": "#2f3032"
+   },
+   "arch_rear_l:black_plastic": {
+    "v": 0.300781,
+    "colour": "#2f3032"
+   },
+   "arch_rear_r:black_plastic": {
+    "v": 0.308594,
+    "colour": "#2f3032"
+   },
+   "bumper_trim:black_plastic": {
+    "v": 0.316406,
+    "colour": "#2f3032"
+   },
+   "lip_front:black_plastic": {
+    "v": 0.324219,
+    "colour": "#2f3032"
+   },
+   "sill_foot_l:black_plastic": {
+    "v": 0.332031,
+    "colour": "#2f3032"
+   },
+   "sill_foot_r:black_plastic": {
+    "v": 0.339844,
+    "colour": "#2f3032"
+   },
+   "exhaust_soot": {
+    "v": 0.347656,
+    "colour": "#36302b"
+   },
+   "lamp_tail_ring": {
+    "v": 0.355469,
+    "colour": "#33363a"
+   },
+   "collar_purple": {
+    "v": 0.363281,
+    "colour": "#502465"
+   },
+   "lamp_tail_edge": {
+    "v": 0.371094,
+    "colour": "#383b3e"
+   },
+   "satin": {
+    "v": 0.378906,
+    "colour": "#3b3d40"
+   },
+   "lamp_head_flute": {
+    "v": 0.386719,
+    "colour": "#3c3f42"
+   },
+   "lamp_head_rim": {
+    "v": 0.394531,
+    "colour": "#3d4043"
+   },
+   "lamp_tail_bar": {
+    "v": 0.402344,
+    "colour": "#a01424"
+   },
+   "triangle_red": {
+    "v": 0.410156,
+    "colour": "#8e1d2f"
+   },
+   "lamp_tail_mirror": {
+    "v": 0.417969,
+    "colour": "#a51621"
+   },
+   "caliper": {
+    "v": 0.425781,
+    "colour": "#b5101a"
+   },
+   "lamp_head_stud": {
+    "v": 0.433594,
+    "colour": "#3e444b"
+   },
+   "boot_lining": {
+    "v": 0.441406,
+    "colour": "#454545"
+   },
+   "plate_blue": {
+    "v": 0.449219,
+    "colour": "#164f9e"
+   },
+   "grille_edge": {
+    "v": 0.457031,
+    "colour": "#464749"
+   },
+   "lamp_tail_halo": {
+    "v": 0.464844,
+    "colour": "#464749"
+   },
+   "lamp_head_satin": {
+    "v": 0.472656,
+    "colour": "#464a4e"
+   },
+   "cast": {
+    "v": 0.480469,
+    "colour": "#4d4945"
+   },
+   "pad_blue": {
+    "v": 0.488281,
+    "colour": "#1f52a8"
+   },
+   "decal_red": {
+    "v": 0.496094,
+    "colour": "#c41d27"
+   },
+   "lamp_tail_rings_c": {
+    "v": 0.503906,
+    "colour": "#515254"
+   },
+   "stud": {
+    "v": 0.511719,
+    "colour": "#5d5853"
+   },
+   "exhaust_tip": {
+    "v": 0.519531,
+    "colour": "#5f5b57"
+   },
+   "lamp_head_inner": {
+    "v": 0.527344,
+    "colour": "#585e66"
+   },
+   "copper": {
+    "v": 0.535156,
+    "colour": "#875035"
+   },
+   "satin_grey": {
+    "v": 0.542969,
+    "colour": "#646568"
+   },
+   "lamp_tail_rings_b": {
+    "v": 0.550781,
+    "colour": "#6a6b6c"
+   },
+   "lamp_head_bowl": {
+    "v": 0.558594,
+    "colour": "#666d75"
+   },
+   "lamp_head_amber_deep": {
+    "v": 0.566406,
+    "colour": "#b9571b"
+   },
+   "zinc": {
+    "v": 0.574219,
+    "colour": "#6f7276"
+   },
+   "alloy": {
+    "v": 0.582031,
+    "colour": "#797771"
+   },
+   "lamp_amber": {
+    "v": 0.589844,
+    "colour": "#c4650f"
+   },
+   "brass": {
+    "v": 0.597656,
+    "colour": "#987537"
+   },
+   "webbing_worn": {
+    "v": 0.605469,
+    "colour": "#dc4d5e"
+   },
+   "lamp_tail_rings": {
+    "v": 0.613281,
+    "colour": "#7e8083"
+   },
+   "lamp_head_amber": {
+    "v": 0.621094,
+    "colour": "#bc723b"
+   },
+   "steel": {
+    "v": 0.628906,
+    "colour": "#818386"
+   },
+   "satin_silver": {
+    "v": 0.636719,
+    "colour": "#8b8d90"
+   },
+   "cap_beige": {
+    "v": 0.644531,
+    "colour": "#a89374"
+   },
+   "bobbin": {
+    "v": 0.652344,
+    "colour": "#a19a8d"
+   },
+   "lamp_head_plate": {
+    "v": 0.660156,
+    "colour": "#9c9fa0"
+   },
+   "lamp_head_amber_pale": {
+    "v": 0.667969,
+    "colour": "#b49b7d"
+   },
+   "lamp_fog_cup_clear": {
+    "v": 0.675781,
+    "colour": "#a3a4a5"
+   },
+   "spring_yellow": {
+    "v": 0.683594,
+    "colour": "#d6a912"
+   },
+   "lamp_head_line": {
+    "v": 0.691406,
+    "colour": "#a5a8a9"
+   },
+   "disc": {
+    "v": 0.699219,
+    "colour": "#a8a9a9"
+   },
+   "lamp_head_barrel": {
+    "v": 0.707031,
+    "colour": "#aaabac"
+   },
+   "chrome": {
+    "v": 0.714844,
+    "colour": "#adafaf"
+   },
+   "decal_silver": {
+    "v": 0.722656,
+    "colour": "#b3afa8"
+   },
+   "lamp_head_cup": {
+    "v": 0.730469,
+    "colour": "#b1b2b4"
+   },
+   "lamp_head_chrome": {
+    "v": 0.738281,
+    "colour": "#b3b4b5"
+   },
+   "plate_yellow": {
+    "v": 0.746094,
+    "colour": "#e6c51c"
+   },
+   "tank_cast": {
+    "v": 0.753906,
+    "colour": "#d2d2d0"
+   },
+   "plate_white": {
+    "v": 0.761719,
+    "colour": "#eceded"
+   }
+  },
+  "int_palette": {
+   "label_black": {
+    "v": 0.007813,
+    "colour": "#0a0a0a"
+   },
+   "bracket": {
+    "v": 0.023438,
+    "colour": "#121212"
+   },
+   "recess_black": {
+    "v": 0.039063,
+    "colour": "#121214"
+   },
+   "shell": {
+    "v": 0.054688,
+    "colour": "#121214"
+   },
+   "gauge_face": {
+    "v": 0.070313,
+    "colour": "#0d181b"
+   },
+   "leatherette": {
+    "v": 0.085938,
+    "colour": "#151516"
+   },
+   "interior": {
+    "v": 0.101563,
+    "colour": "#161617"
+   },
+   "rubber": {
+    "v": 0.117188,
+    "colour": "#161617"
+   },
+   "decal_black": {
+    "v": 0.132813,
+    "colour": "#191919"
+   },
+   "powder_black": {
+    "v": 0.148438,
+    "colour": "#19191b"
+   },
+   "display_red": {
+    "v": 0.164063,
+    "colour": "#450710"
+   },
+   "suede": {
+    "v": 0.179688,
+    "colour": "#1d1d1e"
+   },
+   "leather": {
+    "v": 0.195313,
+    "colour": "#1e1d1e"
+   },
+   "dial_face": {
+    "v": 0.210938,
+    "colour": "#1d1e1f"
+   },
+   "black_plastic": {
+    "v": 0.226563,
+    "colour": "#1e1e21"
+   },
+   "smooth_black": {
+    "v": 0.242188,
+    "colour": "#1e1f21"
+   },
+   "hose_black": {
+    "v": 0.257813,
+    "colour": "#201f1f"
+   },
+   "lens_red": {
+    "v": 0.273438,
+    "colour": "#5a060c"
+   },
+   "dash_grain": {
+    "v": 0.289063,
+    "colour": "#222324"
+   },
+   "soft_grain": {
+    "v": 0.304688,
+    "colour": "#232426"
+   },
+   "floor_mat_edge": {
+    "v": 0.320313,
+    "colour": "#262628"
+   },
+   "stipple": {
+    "v": 0.335938,
+    "colour": "#272729"
+   },
+   "floor_mat": {
+    "v": 0.351563,
+    "colour": "#292828"
+   },
+   "plug_red": {
+    "v": 0.367188,
+    "colour": "#6a1420"
+   },
+   "rev_face": {
+    "v": 0.382813,
+    "colour": "#303133"
+   },
+   "webbing_thread": {
+    "v": 0.398438,
+    "colour": "#8f0a16"
+   },
+   "carpet": {
+    "v": 0.414063,
+    "colour": "#373636"
+   },
+   "seat_l:suede": {
+    "v": 0.429688,
+    "colour": "#3b3a39"
+   },
+   "seat_r:suede": {
+    "v": 0.445313,
+    "colour": "#3b3a39"
+   },
+   "webbing": {
+    "v": 0.460938,
+    "colour": "#a50d1e"
+   },
+   "dial_dim": {
+    "v": 0.476563,
+    "colour": "#3c3d40"
+   },
+   "stitch": {
+    "v": 0.492188,
+    "colour": "#6f3530"
+   },
+   "webbing_red": {
+    "v": 0.507813,
+    "colour": "#aa1929"
+   },
+   "dial_teal_dim": {
+    "v": 0.523438,
+    "colour": "#305257"
+   },
+   "dial_red": {
+    "v": 0.539063,
+    "colour": "#bc1d1d"
+   },
+   "headliner": {
+    "v": 0.554688,
+    "colour": "#4d4d4e"
+   },
+   "pillar_cloth": {
+    "v": 0.570313,
+    "colour": "#4d4d4e"
+   },
+   "decal_red": {
+    "v": 0.585938,
+    "colour": "#c41d27"
+   },
+   "tow_strap:webbing": {
+    "v": 0.601563,
+    "colour": "#c62f36"
+   },
+   "pump_green": {
+    "v": 0.617188,
+    "colour": "#3d7440"
+   },
+   "plug_amber": {
+    "v": 0.632813,
+    "colour": "#b5631c"
+   },
+   "dial_grey": {
+    "v": 0.648438,
+    "colour": "#7c7d7e"
+   },
+   "lcd": {
+    "v": 0.664063,
+    "colour": "#7c8981"
+   },
+   "dial_teal": {
+    "v": 0.679688,
+    "colour": "#619599"
+   },
+   "felt_grey": {
+    "v": 0.695313,
+    "colour": "#8b8880"
+   },
+   "dial_orange": {
+    "v": 0.710938,
+    "colour": "#ed6f19"
+   },
+   "suede_yellow": {
+    "v": 0.726563,
+    "colour": "#bc9b38"
+   },
+   "decal_yellow": {
+    "v": 0.742188,
+    "colour": "#e5bc27"
+   },
+   "inner_paint": {
+    "v": 0.757813,
+    "colour": "#bdbcb6"
+   },
+   "inner_paint_sealer": {
+    "v": 0.773438,
+    "colour": "#c2c0b6"
+   },
+   "seat_logo": {
+    "v": 0.789063,
+    "colour": "#c9ccd0"
+   },
+   "label_yellow": {
+    "v": 0.804688,
+    "colour": "#f2dd10"
+   },
+   "lamp": {
+    "v": 0.820313,
+    "colour": "#d8d9d6"
+   },
+   "dial_white": {
+    "v": 0.835938,
+    "colour": "#dddfe1"
+   },
+   "decal_white": {
+    "v": 0.851563,
+    "colour": "#e1e2e3"
+   },
+   "label_white": {
+    "v": 0.867188,
+    "colour": "#e9e9e6"
+   }
+  },
+  "glass_palette": {
+   "glass": {
+    "v": 0.03125,
+    "colour": "#000000",
+    "alpha": 0.3
+   },
+   "glass_tint": {
+    "v": 0.09375,
+    "colour": "#000000",
+    "alpha": 0.8
+   },
+   "glass_tint_quarter": {
+    "v": 0.15625,
+    "colour": "#000000",
+    "alpha": 0.7
+   },
+   "lamp_clear": {
+    "v": 0.21875,
+    "colour": "#000000",
+    "alpha": 0.05
+   },
+   "lens_head": {
+    "v": 0.28125,
+    "colour": "#000000",
+    "alpha": 0.04
+   },
+   "lens_tail": {
+    "v": 0.34375,
+    "colour": "#000000",
+    "alpha": 0.04
+   },
+   "lens_fog": {
+    "v": 0.40625,
+    "colour": "#000000",
+    "alpha": 0.04
+   },
+   "lens_eye": {
+    "v": 0.46875,
+    "colour": "#1a1c1e",
+    "alpha": 0.2
+   },
+   "glass_inside": {
+    "v": 0.53125,
+    "colour": "#000000",
+    "alpha": 0.05
+   },
+   "glass_door_inside": {
+    "v": 0.59375,
+    "colour": "#000000",
+    "alpha": 0.1
+   },
+   "glass_tint_inside": {
+    "v": 0.65625,
+    "colour": "#000000",
+    "alpha": 0.3
+   },
+   "glass_dial": {
+    "v": 0.71875,
+    "colour": "#000000",
+    "alpha": 0.03
+   }
+  }
+ }
+}

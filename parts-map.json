@@ -1,0 +1,5616 @@
+{
+ "about": "Written by tools/import-parts.mjs. parent is the node of the game model that carries a piece.",
+ "parts": {
+  "bonnet": {
+   "group": "bonnet",
+   "triangles": 16112,
+   "from": 219951,
+   "mm95": 0.36,
+   "mm99": 0.51,
+   "nodes": {
+    "bonnet": {
+     "parent": "MOTORHOOD",
+     "materials": {
+      "paint": {
+       "triangles": 16112
+      }
+     }
+    }
+   }
+  },
+  "scoop": {
+   "group": "bonnet",
+   "triangles": 3639,
+   "from": 83590,
+   "mm95": 0.38,
+   "mm99": 0.54,
+   "nodes": {
+    "scoop": {
+     "parent": "MOTORHOOD",
+     "materials": {
+      "carbon": {
+       "triangles": 3367,
+       "uv": true
+      },
+      "paint": {
+       "triangles": 179
+      },
+      "interior": {
+       "triangles": 93
+      }
+     }
+    }
+   }
+  },
+  "vent_l": {
+   "group": "bonnet",
+   "triangles": 3094,
+   "from": 65391,
+   "mm95": 0.31,
+   "mm99": 0.45,
+   "nodes": {
+    "vent_l": {
+     "parent": "MOTORHOOD",
+     "materials": {
+      "carbon_satin": {
+       "triangles": 2615,
+       "uv": true
+      },
+      "interior": {
+       "triangles": 306
+      },
+      "carbon": {
+       "triangles": 173,
+       "uv": true
+      }
+     }
+    }
+   }
+  },
+  "vent_r": {
+   "group": "bonnet",
+   "triangles": 3143,
+   "from": 65391,
+   "mm95": 0.32,
+   "mm99": 0.46,
+   "nodes": {
+    "vent_r": {
+     "parent": "MOTORHOOD",
+     "materials": {
+      "carbon_satin": {
+       "triangles": 2648,
+       "uv": true
+      },
+      "interior": {
+       "triangles": 313
+      },
+      "carbon": {
+       "triangles": 182,
+       "uv": true
+      }
+     }
+    }
+   }
+  },
+  "washer_jet_l": {
+   "group": "bonnet",
+   "triangles": 133,
+   "from": 818,
+   "mm95": 0.41,
+   "mm99": 0.56,
+   "nodes": {
+    "washer_jet_l": {
+     "parent": "MOTORHOOD",
+     "materials": {
+      "black_plastic": {
+       "triangles": 123
+      },
+      "interior": {
+       "triangles": 10
+      }
+     }
+    }
+   }
+  },
+  "washer_jet_r": {
+   "group": "bonnet",
+   "triangles": 131,
+   "from": 818,
+   "mm95": 0.41,
+   "mm99": 0.55,
+   "nodes": {
+    "washer_jet_r": {
+     "parent": "MOTORHOOD",
+     "materials": {
+      "black_plastic": {
+       "triangles": 121
+      },
+      "interior": {
+       "triangles": 10
+      }
+     }
+    }
+   }
+  },
+  "badge_front": {
+   "group": "bonnet",
+   "triangles": 723,
+   "from": 3711,
+   "mm95": 0.38,
+   "mm99": 0.78,
+   "nodes": {
+    "badge_front": {
+     "parent": "MOTORHOOD",
+     "materials": {
+      "chrome": {
+       "triangles": 706
+      },
+      "paint_black": {
+       "triangles": 17
+      }
+     }
+    }
+   }
+  },
+  "bumper_front": {
+   "group": "nose",
+   "triangles": 6692,
+   "from": 186853,
+   "mm95": 0.75,
+   "mm99": 1.11,
+   "nodes": {
+    "bumper_front": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 6357
+      },
+      "interior": {
+       "triangles": 335
+      }
+     }
+    }
+   }
+  },
+  "lip_front": {
+   "group": "nose",
+   "triangles": 2557,
+   "from": 94023,
+   "mm95": 1.23,
+   "mm99": 1.74,
+   "nodes": {
+    "lip_front": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 2533
+      },
+      "interior": {
+       "triangles": 24
+      }
+     }
+    }
+   }
+  },
+  "grille_lower": {
+   "group": "nose",
+   "triangles": 7033,
+   "from": 75860,
+   "mm95": 1.4,
+   "mm99": 2.4,
+   "nodes": {
+    "grille_lower": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 961
+      },
+      "grille_flank": {
+       "triangles": 3108
+      },
+      "grille_edge": {
+       "triangles": 2323
+      },
+      "cooler_dark": {
+       "triangles": 512
+      },
+      "interior": {
+       "triangles": 129
+      }
+     }
+    }
+   }
+  },
+  "grille_upper": {
+   "group": "nose",
+   "triangles": 6847,
+   "from": 108318,
+   "mm95": 1.41,
+   "mm99": 2.63,
+   "nodes": {
+    "grille_upper": {
+     "parent": "TRIM",
+     "materials": {
+      "paint_black": {
+       "triangles": 438
+      },
+      "interior": {
+       "triangles": 282
+      },
+      "black_plastic": {
+       "triangles": 348
+      },
+      "grille_flank": {
+       "triangles": 2753
+      },
+      "grille_edge": {
+       "triangles": 2117
+      },
+      "cooler_dark": {
+       "triangles": 641
+      },
+      "tank_cast": {
+       "triangles": 268
+      }
+     }
+    }
+   }
+  },
+  "intake_l": {
+   "group": "nose",
+   "triangles": 7764,
+   "from": 32546,
+   "mm95": 1.24,
+   "mm99": 1.65,
+   "nodes": {
+    "intake_l": {
+     "parent": "TRIM",
+     "materials": {
+      "paint_black": {
+       "triangles": 2801
+      },
+      "black_plastic": {
+       "triangles": 922
+      },
+      "interior": {
+       "triangles": 841
+      },
+      "rubber": {
+       "triangles": 3200
+      }
+     }
+    }
+   }
+  },
+  "intake_r": {
+   "group": "nose",
+   "triangles": 7948,
+   "from": 32546,
+   "mm95": 1.28,
+   "mm99": 1.66,
+   "nodes": {
+    "intake_r": {
+     "parent": "TRIM",
+     "materials": {
+      "paint_black": {
+       "triangles": 2809
+      },
+      "black_plastic": {
+       "triangles": 915
+      },
+      "interior": {
+       "triangles": 989
+      },
+      "rubber": {
+       "triangles": 3235
+      }
+     }
+    }
+   }
+  },
+  "tow_strap": {
+   "group": "nose",
+   "triangles": 656,
+   "from": 64880,
+   "mm95": 2.19,
+   "mm99": 3.17,
+   "nodes": {
+    "tow_strap": {
+     "parent": "TRIM",
+     "materials": {
+      "webbing": {
+       "triangles": 588,
+       "uv": true
+      },
+      "webbing_worn": {
+       "triangles": 22
+      },
+      "interior": {
+       "triangles": 46
+      }
+     }
+    }
+   }
+  },
+  "plate_front": {
+   "group": "nose",
+   "triangles": 111,
+   "from": 456,
+   "mm95": 1.47,
+   "mm99": 2.07,
+   "nodes": {
+    "plate_front": {
+     "parent": "SHELL",
+     "materials": {
+      "decal": {
+       "triangles": 33,
+       "uv": true
+      },
+      "rim": {
+       "triangles": 59
+      },
+      "black_plastic": {
+       "triangles": 19
+      }
+     }
+    }
+   }
+  },
+  "bumper_rear": {
+   "group": "tail",
+   "triangles": 7833,
+   "from": 220624,
+   "mm95": 0.52,
+   "mm99": 0.72,
+   "nodes": {
+    "bumper_rear": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 7677
+      },
+      "interior": {
+       "triangles": 64
+      },
+      "gap_shade": {
+       "triangles": 92
+      }
+     }
+    }
+   }
+  },
+  "bumper_trim": {
+   "group": "tail",
+   "triangles": 725,
+   "from": 5766,
+   "mm95": 0.66,
+   "mm99": 0.79,
+   "nodes": {
+    "bumper_trim": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 725
+      }
+     }
+    }
+   }
+  },
+  "diffuser": {
+   "group": "tail",
+   "triangles": 5276,
+   "from": 66939,
+   "mm95": 0.54,
+   "mm99": 0.92,
+   "nodes": {
+    "diffuser": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 4875
+      },
+      "interior": {
+       "triangles": 401
+      }
+     }
+    }
+   }
+  },
+  "exhaust": {
+   "group": "tail",
+   "triangles": 1433,
+   "from": 5376,
+   "mm95": 0.63,
+   "mm99": 0.79,
+   "nodes": {
+    "exhaust": {
+     "parent": "TRIM",
+     "materials": {
+      "exhaust_tip": {
+       "triangles": 496
+      },
+      "exhaust_soot": {
+       "triangles": 87
+      },
+      "grime": {
+       "triangles": 612
+      },
+      "cast": {
+       "triangles": 117
+      },
+      "hat": {
+       "triangles": 121
+      }
+     }
+    }
+   }
+  },
+  "slot_rear": {
+   "group": "tail",
+   "triangles": 4450,
+   "from": 17208,
+   "mm95": 0.72,
+   "mm99": 1,
+   "nodes": {
+    "slot_rear": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 4450
+      }
+     }
+    }
+   }
+  },
+  "plate_rear": {
+   "group": "tail",
+   "triangles": 1735,
+   "from": 4517,
+   "mm95": 0.76,
+   "mm99": 1.95,
+   "nodes": {
+    "plate_rear": {
+     "parent": "SHELL",
+     "materials": {
+      "plate_black": {
+       "triangles": 1314
+      },
+      "plate_white": {
+       "triangles": 174
+      },
+      "plate_blue": {
+       "triangles": 30
+      },
+      "plate_yellow": {
+       "triangles": 138
+      },
+      "black_plastic": {
+       "triangles": 79
+      }
+     }
+    }
+   }
+  },
+  "park_sensor_l": {
+   "group": "tail",
+   "triangles": 232,
+   "from": 1344,
+   "mm95": 0.38,
+   "mm99": 0.6,
+   "nodes": {
+    "park_sensor_l": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 207
+      },
+      "black_plastic": {
+       "triangles": 25
+      }
+     }
+    }
+   }
+  },
+  "park_sensor_r": {
+   "group": "tail",
+   "triangles": 246,
+   "from": 1344,
+   "mm95": 0.39,
+   "mm99": 0.47,
+   "nodes": {
+    "park_sensor_r": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 220
+      },
+      "black_plastic": {
+       "triangles": 26
+      }
+     }
+    }
+   }
+  },
+  "wing_l": {
+   "group": "doors",
+   "triangles": 4078,
+   "from": 64941,
+   "mm95": 0.94,
+   "mm99": 1.55,
+   "nodes": {
+    "wing_l": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 2411
+      },
+      "interior": {
+       "triangles": 1667
+      }
+     }
+    }
+   }
+  },
+  "wing_r": {
+   "group": "doors",
+   "triangles": 4112,
+   "from": 64941,
+   "mm95": 0.89,
+   "mm99": 1.4,
+   "nodes": {
+    "wing_r": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 2451
+      },
+      "interior": {
+       "triangles": 1661
+      }
+     }
+    }
+   }
+  },
+  "scuttle_l": {
+   "group": "doors",
+   "triangles": 2854,
+   "from": 34250,
+   "mm95": 0.7,
+   "mm99": 1.18,
+   "nodes": {
+    "scuttle_l": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 944
+      },
+      "interior": {
+       "triangles": 96
+      },
+      "chrome": {
+       "triangles": 842
+      },
+      "black_plastic": {
+       "triangles": 614
+      }
+     }
+    },
+    "scuttle_l_amber": {
+     "parent": "LAMPS",
+     "role": "INDICATOR_LS",
+     "materials": {
+      "lamp_amber": {
+       "triangles": 42
+      }
+     }
+    },
+    "scuttle_l_cover": {
+     "parent": "LAMPS",
+     "role": "cover",
+     "materials": {
+      "lamp_clear": {
+       "triangles": 316
+      }
+     }
+    }
+   }
+  },
+  "scuttle_r": {
+   "group": "doors",
+   "triangles": 2862,
+   "from": 34250,
+   "mm95": 0.68,
+   "mm99": 1.15,
+   "nodes": {
+    "scuttle_r": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 977
+      },
+      "interior": {
+       "triangles": 94
+      },
+      "chrome": {
+       "triangles": 817
+      },
+      "black_plastic": {
+       "triangles": 626
+      }
+     }
+    },
+    "scuttle_r_amber": {
+     "parent": "LAMPS",
+     "role": "INDICATOR_RS",
+     "materials": {
+      "lamp_amber": {
+       "triangles": 43
+      }
+     }
+    },
+    "scuttle_r_cover": {
+     "parent": "LAMPS",
+     "role": "cover",
+     "materials": {
+      "lamp_clear": {
+       "triangles": 305
+      }
+     }
+    }
+   }
+  },
+  "door_l": {
+   "group": "doors",
+   "triangles": 6698,
+   "from": 208915,
+   "mm95": 0.76,
+   "mm99": 1.28,
+   "nodes": {
+    "door_l": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 4227
+      },
+      "interior": {
+       "triangles": 2471
+      }
+     }
+    }
+   }
+  },
+  "door_r": {
+   "group": "doors",
+   "triangles": 6710,
+   "from": 208915,
+   "mm95": 0.78,
+   "mm99": 1.26,
+   "nodes": {
+    "door_r": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 4252
+      },
+      "interior": {
+       "triangles": 2458
+      }
+     }
+    }
+   }
+  },
+  "handle_l": {
+   "group": "doors",
+   "triangles": 1057,
+   "from": 35328,
+   "mm95": 0.39,
+   "mm99": 0.51,
+   "nodes": {
+    "handle_l": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 940
+      },
+      "chrome": {
+       "triangles": 115
+      },
+      "interior": {
+       "triangles": 2
+      }
+     }
+    }
+   }
+  },
+  "handle_r": {
+   "group": "doors",
+   "triangles": 962,
+   "from": 34560,
+   "mm95": 0.39,
+   "mm99": 0.51,
+   "nodes": {
+    "handle_r": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 962
+      }
+     }
+    }
+   }
+  },
+  "fuel_cap": {
+   "group": "doors",
+   "triangles": 629,
+   "from": 73080,
+   "mm95": 0.32,
+   "mm99": 0.42,
+   "nodes": {
+    "fuel_cap": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 629
+      }
+     }
+    }
+   }
+  },
+  "quarter_l": {
+   "group": "sides",
+   "triangles": 9559,
+   "from": 171242,
+   "mm95": 0.85,
+   "mm99": 1.53,
+   "nodes": {
+    "quarter_l": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 5829
+      },
+      "interior": {
+       "triangles": 3730
+      }
+     }
+    }
+   }
+  },
+  "quarter_r": {
+   "group": "sides",
+   "triangles": 7868,
+   "from": 149289,
+   "mm95": 0.91,
+   "mm99": 1.53,
+   "nodes": {
+    "quarter_r": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 4538
+      },
+      "interior": {
+       "triangles": 3330
+      }
+     }
+    }
+   }
+  },
+  "sill_l": {
+   "group": "sides",
+   "triangles": 8015,
+   "from": 160244,
+   "mm95": 0.75,
+   "mm99": 1.41,
+   "nodes": {
+    "sill_l": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 4802
+      },
+      "interior": {
+       "triangles": 2993
+      },
+      "black_plastic": {
+       "triangles": 220
+      }
+     }
+    }
+   }
+  },
+  "sill_r": {
+   "group": "sides",
+   "triangles": 8065,
+   "from": 160244,
+   "mm95": 0.66,
+   "mm99": 1.33,
+   "nodes": {
+    "sill_r": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 4834
+      },
+      "interior": {
+       "triangles": 3006
+      },
+      "black_plastic": {
+       "triangles": 225
+      }
+     }
+    }
+   }
+  },
+  "sill_foot_l": {
+   "group": "sides",
+   "triangles": 2632,
+   "from": 142418,
+   "mm95": 0.46,
+   "mm99": 0.66,
+   "nodes": {
+    "sill_foot_l": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 2632
+      }
+     }
+    }
+   }
+  },
+  "sill_foot_r": {
+   "group": "sides",
+   "triangles": 2460,
+   "from": 142418,
+   "mm95": 0.4,
+   "mm99": 0.56,
+   "nodes": {
+    "sill_foot_r": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 2460
+      }
+     }
+    }
+   }
+  },
+  "arch_front_l": {
+   "group": "sides",
+   "triangles": 2468,
+   "from": 102984,
+   "mm95": 0.55,
+   "mm99": 0.83,
+   "nodes": {
+    "arch_front_l": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 2468
+      }
+     }
+    }
+   }
+  },
+  "arch_front_r": {
+   "group": "sides",
+   "triangles": 2446,
+   "from": 102984,
+   "mm95": 0.51,
+   "mm99": 0.77,
+   "nodes": {
+    "arch_front_r": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 2446
+      }
+     }
+    }
+   }
+  },
+  "arch_rear_l": {
+   "group": "sides",
+   "triangles": 2175,
+   "from": 83430,
+   "mm95": 0.51,
+   "mm99": 0.73,
+   "nodes": {
+    "arch_rear_l": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 2175
+      }
+     }
+    }
+   }
+  },
+  "arch_rear_r": {
+   "group": "sides",
+   "triangles": 2180,
+   "from": 83430,
+   "mm95": 0.54,
+   "mm99": 0.72,
+   "nodes": {
+    "arch_rear_r": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 2180
+      }
+     }
+    }
+   }
+  },
+  "windscreen": {
+   "group": "glass",
+   "triangles": 11521,
+   "from": 135479,
+   "mm95": 0.34,
+   "mm99": 0.47,
+   "nodes": {
+    "windscreen": {
+     "parent": "SHELL",
+     "materials": {
+      "gloss_black": {
+       "triangles": 4262
+      },
+      "black_plastic": {
+       "triangles": 1111
+      },
+      "interior": {
+       "triangles": 4602
+      }
+     }
+    },
+    "windscreen_outer": {
+     "parent": "GLASS_OUT",
+     "materials": {
+      "glass": {
+       "triangles": 774
+      }
+     }
+    },
+    "windscreen_inner": {
+     "parent": "GLASS_IN",
+     "materials": {
+      "glass": {
+       "triangles": 772
+      }
+     }
+    }
+   }
+  },
+  "door_glass_l": {
+   "group": "glass",
+   "triangles": 924,
+   "from": 33032,
+   "mm95": 0.33,
+   "mm99": 0.44,
+   "nodes": {
+    "door_glass_l_outer": {
+     "parent": "GLASS_OUT",
+     "materials": {
+      "glass": {
+       "triangles": 568
+      }
+     }
+    },
+    "door_glass_l_inner": {
+     "parent": "GLASS_IN",
+     "materials": {
+      "glass": {
+       "triangles": 356
+      }
+     }
+    }
+   }
+  },
+  "door_glass_r": {
+   "group": "glass",
+   "triangles": 955,
+   "from": 33032,
+   "mm95": 0.37,
+   "mm99": 0.48,
+   "nodes": {
+    "door_glass_r_outer": {
+     "parent": "GLASS_OUT",
+     "materials": {
+      "glass": {
+       "triangles": 582
+      }
+     }
+    },
+    "door_glass_r_inner": {
+     "parent": "GLASS_IN",
+     "materials": {
+      "glass": {
+       "triangles": 373
+      }
+     }
+    }
+   }
+  },
+  "quarter_glass_l": {
+   "group": "glass",
+   "triangles": 4000,
+   "from": 91303,
+   "mm95": 0.32,
+   "mm99": 0.45,
+   "nodes": {
+    "quarter_glass_l_outer": {
+     "parent": "GLASS_OUT",
+     "materials": {
+      "glass_tint": {
+       "triangles": 853
+      }
+     }
+    },
+    "quarter_glass_l_inner": {
+     "parent": "GLASS_IN",
+     "materials": {
+      "glass_tint": {
+       "triangles": 656
+      }
+     }
+    },
+    "quarter_glass_l": {
+     "parent": "SHELL",
+     "materials": {
+      "interior": {
+       "triangles": 2051
+      },
+      "rubber": {
+       "triangles": 440
+      }
+     }
+    }
+   }
+  },
+  "quarter_glass_r": {
+   "group": "glass",
+   "triangles": 3769,
+   "from": 91303,
+   "mm95": 0.29,
+   "mm99": 0.43,
+   "nodes": {
+    "quarter_glass_r_outer": {
+     "parent": "GLASS_OUT",
+     "materials": {
+      "glass_tint": {
+       "triangles": 735
+      }
+     }
+    },
+    "quarter_glass_r_inner": {
+     "parent": "GLASS_IN",
+     "materials": {
+      "glass_tint": {
+       "triangles": 542
+      }
+     }
+    },
+    "quarter_glass_r": {
+     "parent": "SHELL",
+     "materials": {
+      "interior": {
+       "triangles": 2092
+      },
+      "rubber": {
+       "triangles": 400
+      }
+     }
+    }
+   }
+  },
+  "rear_window": {
+   "group": "glass",
+   "triangles": 5042,
+   "from": 112221,
+   "mm95": 0.37,
+   "mm99": 0.51,
+   "nodes": {
+    "rear_window": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 3596
+      },
+      "rubber": {
+       "triangles": 171
+      },
+      "cap_beige": {
+       "triangles": 89
+      },
+      "black_plastic": {
+       "triangles": 388
+      },
+      "interior": {
+       "triangles": 386
+      }
+     }
+    },
+    "rear_window_outer": {
+     "parent": "GLASS_OUT",
+     "materials": {
+      "glass_tint": {
+       "triangles": 206
+      }
+     }
+    },
+    "rear_window_inner": {
+     "parent": "GLASS_IN",
+     "materials": {
+      "glass_tint": {
+       "triangles": 206
+      }
+     }
+    }
+   }
+  },
+  "sunroof_front": {
+   "group": "glass",
+   "triangles": 1792,
+   "from": 25800,
+   "mm95": 0.37,
+   "mm99": 0.48,
+   "nodes": {
+    "sunroof_front_outer": {
+     "parent": "GLASS_OUT",
+     "materials": {
+      "glass_tint": {
+       "triangles": 909
+      }
+     }
+    },
+    "sunroof_front_inner": {
+     "parent": "GLASS_IN",
+     "materials": {
+      "glass_tint": {
+       "triangles": 883
+      }
+     }
+    }
+   }
+  },
+  "sunroof_rear": {
+   "group": "glass",
+   "triangles": 1893,
+   "from": 26715,
+   "mm95": 0.38,
+   "mm99": 0.54,
+   "nodes": {
+    "sunroof_rear_outer": {
+     "parent": "GLASS_OUT",
+     "materials": {
+      "glass_tint": {
+       "triangles": 956
+      }
+     }
+    },
+    "sunroof_rear_inner": {
+     "parent": "GLASS_IN",
+     "materials": {
+      "glass_tint": {
+       "triangles": 937
+      }
+     }
+    }
+   }
+  },
+  "pillar_a_l": {
+   "group": "glass",
+   "triangles": 1766,
+   "from": 50007,
+   "mm95": 0.33,
+   "mm99": 0.44,
+   "nodes": {
+    "pillar_a_l": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 807
+      },
+      "interior": {
+       "triangles": 219
+      },
+      "rubber": {
+       "triangles": 740
+      }
+     }
+    }
+   }
+  },
+  "pillar_a_r": {
+   "group": "glass",
+   "triangles": 1745,
+   "from": 50007,
+   "mm95": 0.31,
+   "mm99": 0.46,
+   "nodes": {
+    "pillar_a_r": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 796
+      },
+      "interior": {
+       "triangles": 215
+      },
+      "rubber": {
+       "triangles": 734
+      }
+     }
+    }
+   }
+  },
+  "pillar_c_l": {
+   "group": "glass",
+   "triangles": 1785,
+   "from": 34619,
+   "mm95": 0.39,
+   "mm99": 0.56,
+   "nodes": {
+    "pillar_c_l": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 745
+      },
+      "interior": {
+       "triangles": 278
+      },
+      "rubber": {
+       "triangles": 762
+      }
+     }
+    }
+   }
+  },
+  "pillar_c_r": {
+   "group": "glass",
+   "triangles": 1782,
+   "from": 34619,
+   "mm95": 0.36,
+   "mm99": 0.48,
+   "nodes": {
+    "pillar_c_r": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 737
+      },
+      "interior": {
+       "triangles": 275
+      },
+      "rubber": {
+       "triangles": 770
+      }
+     }
+    }
+   }
+  },
+  "mirror_l": {
+   "group": "mirrors",
+   "triangles": 2509,
+   "from": 37200,
+   "mm95": 0.54,
+   "mm99": 0.68,
+   "nodes": {
+    "mirror_l": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 790
+      },
+      "black_plastic": {
+       "triangles": 1695
+      }
+     }
+    },
+    "mirror_l_glass": {
+     "parent": "MIRROR_L",
+     "materials": {
+      "chrome": {
+       "triangles": 24
+      }
+     }
+    }
+   }
+  },
+  "mirror_r": {
+   "group": "mirrors",
+   "triangles": 2489,
+   "from": 37200,
+   "mm95": 0.58,
+   "mm99": 0.74,
+   "nodes": {
+    "mirror_r": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 773
+      },
+      "black_plastic": {
+       "triangles": 1691
+      }
+     }
+    },
+    "mirror_r_glass": {
+     "parent": "MIRROR_R",
+     "materials": {
+      "chrome": {
+       "triangles": 25
+      }
+     }
+    }
+   }
+  },
+  "roof": {
+   "group": "roof",
+   "triangles": 12108,
+   "from": 324193,
+   "mm95": 0.83,
+   "mm99": 1.11,
+   "nodes": {
+    "roof": {
+     "parent": "SHELL",
+     "materials": {
+      "paint_black": {
+       "triangles": 8090
+      },
+      "rubber": {
+       "triangles": 4018
+      }
+     }
+    }
+   }
+  },
+  "roof_rail": {
+   "group": "roof",
+   "triangles": 1440,
+   "from": 105312,
+   "mm95": 0.77,
+   "mm99": 1.03,
+   "nodes": {
+    "roof_rail": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 1440
+      }
+     }
+    }
+   }
+  },
+  "antenna": {
+   "group": "roof",
+   "triangles": 340,
+   "from": 2016,
+   "mm95": 1.18,
+   "mm99": 1.57,
+   "nodes": {
+    "antenna": {
+     "parent": "TRIM",
+     "materials": {
+      "rubber": {
+       "triangles": 130
+      },
+      "black_plastic": {
+       "triangles": 210
+      }
+     }
+    }
+   }
+  },
+  "rear_wing": {
+   "group": "roof",
+   "triangles": 5301,
+   "from": 240070,
+   "mm95": 0.62,
+   "mm99": 0.98,
+   "nodes": {
+    "rear_wing": {
+     "parent": "REAR_WING",
+     "materials": {
+      "paint_black": {
+       "triangles": 4773
+      },
+      "satin": {
+       "triangles": 504
+      },
+      "interior": {
+       "triangles": 24
+      }
+     }
+    }
+   }
+  },
+  "boot_lid": {
+   "group": "roof",
+   "triangles": 16010,
+   "from": 638296,
+   "mm95": 1.06,
+   "mm99": 1.47,
+   "nodes": {
+    "boot_lid": {
+     "parent": "SHELL",
+     "materials": {
+      "paint": {
+       "triangles": 6105
+      },
+      "black_plastic": {
+       "triangles": 1908
+      },
+      "satin_silver": {
+       "triangles": 106
+      },
+      "inner_paint": {
+       "triangles": 392
+      },
+      "boot_lining": {
+       "triangles": 4810
+      },
+      "interior": {
+       "triangles": 110
+      },
+      "triangle_red": {
+       "triangles": 2229
+      },
+      "rubber": {
+       "triangles": 146
+      }
+     }
+    },
+    "boot_lid_lamp_clear": {
+     "parent": "SHELL",
+     "materials": {
+      "lamp_clear": {
+       "triangles": 204
+      }
+     }
+    }
+   }
+  },
+  "badge_rear": {
+   "group": "roof",
+   "triangles": 402,
+   "from": 2195,
+   "mm95": 0.94,
+   "mm99": 1.75,
+   "nodes": {
+    "badge_rear": {
+     "parent": "SHELL",
+     "materials": {
+      "chrome": {
+       "triangles": 304
+      },
+      "satin_silver": {
+       "triangles": 86
+      },
+      "gloss_black": {
+       "triangles": 12
+      }
+     }
+    }
+   }
+  },
+  "badge_jcw": {
+   "group": "roof",
+   "triangles": 2258,
+   "from": 6891,
+   "mm95": 0.75,
+   "mm99": 1.01,
+   "nodes": {
+    "badge_jcw": {
+     "parent": "SHELL",
+     "materials": {
+      "chrome": {
+       "triangles": 637
+      },
+      "satin_silver": {
+       "triangles": 537
+      },
+      "decal_red": {
+       "triangles": 531
+      },
+      "gloss_black": {
+       "triangles": 553
+      }
+     }
+    }
+   }
+  },
+  "lamp_front_l": {
+   "group": "lamps",
+   "triangles": 9705,
+   "from": 351712,
+   "mm95": 2.05,
+   "mm99": 3,
+   "nodes": {
+    "lamp_front_l_paint_black": {
+     "parent": "LAMPS",
+     "materials": {
+      "paint_black": {
+       "triangles": 1521
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_disc": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_disc": {
+       "triangles": 151
+      }
+     }
+    },
+    "lamp_front_l_rubber": {
+     "parent": "LAMPS",
+     "materials": {
+      "rubber": {
+       "triangles": 462
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_flute": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_flute": {
+       "triangles": 765
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_black": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_black": {
+       "triangles": 373
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_inner": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_inner": {
+       "triangles": 807
+      }
+     }
+    },
+    "lamp_front_l_black_plastic": {
+     "parent": "LAMPS",
+     "materials": {
+      "black_plastic": {
+       "triangles": 162
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_barrel": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_barrel": {
+       "triangles": 727
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_chrome": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_chrome": {
+       "triangles": 1053
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_stud": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_stud": {
+       "triangles": 323
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_line": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_line": {
+       "triangles": 699
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_bowl": {
+     "parent": "LAMPS",
+     "role": "LOW_BEAM_L",
+     "materials": {
+      "lamp_head_bowl": {
+       "triangles": 193
+      }
+     }
+    },
+    "lamp_front_l_lens_eye": {
+     "parent": "LAMPS",
+     "role": "LOW_BEAM_L",
+     "materials": {
+      "lens_eye": {
+       "triangles": 229
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_plate": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_plate": {
+       "triangles": 100
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_satin": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_satin": {
+       "triangles": 63
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_rim": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_rim": {
+       "triangles": 553
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_cup": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_cup": {
+       "triangles": 405
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_amber_pale": {
+     "parent": "LAMPS",
+     "role": "INDICATOR_LF",
+     "materials": {
+      "lamp_head_amber_pale": {
+       "triangles": 129
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_amber": {
+     "parent": "LAMPS",
+     "role": "INDICATOR_LF",
+     "materials": {
+      "lamp_head_amber": {
+       "triangles": 125
+      }
+     }
+    },
+    "lamp_front_l_lamp_head_amber_deep": {
+     "parent": "LAMPS",
+     "role": "INDICATOR_LF",
+     "materials": {
+      "lamp_head_amber_deep": {
+       "triangles": 57
+      }
+     }
+    },
+    "lamp_front_l_lens_head": {
+     "parent": "LAMPS",
+     "role": "cover",
+     "materials": {
+      "lens_head": {
+       "triangles": 808
+      }
+     }
+    }
+   }
+  },
+  "lamp_front_r": {
+   "group": "lamps",
+   "triangles": 9747,
+   "from": 351712,
+   "mm95": 1.81,
+   "mm99": 3.34,
+   "nodes": {
+    "lamp_front_r_paint_black": {
+     "parent": "LAMPS",
+     "materials": {
+      "paint_black": {
+       "triangles": 1526
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_disc": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_disc": {
+       "triangles": 154
+      }
+     }
+    },
+    "lamp_front_r_rubber": {
+     "parent": "LAMPS",
+     "materials": {
+      "rubber": {
+       "triangles": 463
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_flute": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_flute": {
+       "triangles": 732
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_black": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_black": {
+       "triangles": 376
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_inner": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_inner": {
+       "triangles": 796
+      }
+     }
+    },
+    "lamp_front_r_black_plastic": {
+     "parent": "LAMPS",
+     "materials": {
+      "black_plastic": {
+       "triangles": 164
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_barrel": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_barrel": {
+       "triangles": 731
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_chrome": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_chrome": {
+       "triangles": 1063
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_stud": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_stud": {
+       "triangles": 346
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_line": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_line": {
+       "triangles": 709
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_bowl": {
+     "parent": "LAMPS",
+     "role": "LOW_BEAM_R",
+     "materials": {
+      "lamp_head_bowl": {
+       "triangles": 202
+      }
+     }
+    },
+    "lamp_front_r_lens_eye": {
+     "parent": "LAMPS",
+     "role": "LOW_BEAM_R",
+     "materials": {
+      "lens_eye": {
+       "triangles": 237
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_plate": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_plate": {
+       "triangles": 97
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_satin": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_satin": {
+       "triangles": 56
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_rim": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_rim": {
+       "triangles": 559
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_cup": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_head_cup": {
+       "triangles": 408
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_amber_pale": {
+     "parent": "LAMPS",
+     "role": "INDICATOR_RF",
+     "materials": {
+      "lamp_head_amber_pale": {
+       "triangles": 129
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_amber": {
+     "parent": "LAMPS",
+     "role": "INDICATOR_RF",
+     "materials": {
+      "lamp_head_amber": {
+       "triangles": 125
+      }
+     }
+    },
+    "lamp_front_r_lamp_head_amber_deep": {
+     "parent": "LAMPS",
+     "role": "INDICATOR_RF",
+     "materials": {
+      "lamp_head_amber_deep": {
+       "triangles": 57
+      }
+     }
+    },
+    "lamp_front_r_lens_head": {
+     "parent": "LAMPS",
+     "role": "cover",
+     "materials": {
+      "lens_head": {
+       "triangles": 817
+      }
+     }
+    }
+   }
+  },
+  "lamp_rear_l": {
+   "group": "lamps",
+   "triangles": 27521,
+   "from": 364642,
+   "mm95": 1.2,
+   "mm99": 2.54,
+   "nodes": {
+    "lamp_rear_l_paint_black": {
+     "parent": "LAMPS",
+     "materials": {
+      "paint_black": {
+       "triangles": 1620
+      }
+     }
+    },
+    "lamp_rear_l_rubber": {
+     "parent": "LAMPS",
+     "materials": {
+      "rubber": {
+       "triangles": 1292
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_black": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_black": {
+       "triangles": 137
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_edge": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_edge": {
+       "triangles": 698
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_red": {
+     "parent": "LAMPS",
+     "role": "BRAKE_L (provisional)",
+     "materials": {
+      "lamp_tail_red": {
+       "triangles": 6789
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_spark": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_spark": {
+       "triangles": 3492
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_block": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_block": {
+       "triangles": 2022
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_mirror": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_mirror": {
+       "triangles": 1916
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_dark": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_dark": {
+       "triangles": 1375
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_wine": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_wine": {
+       "triangles": 1315
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_bar": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_bar": {
+       "triangles": 213
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_deep": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_deep": {
+       "triangles": 242
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_smoke": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_smoke": {
+       "triangles": 690
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_ring": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_ring": {
+       "triangles": 526
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_halo": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_halo": {
+       "triangles": 1511
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_rings_c": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_rings_c": {
+       "triangles": 653
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_rings_b": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_rings_b": {
+       "triangles": 728
+      }
+     }
+    },
+    "lamp_rear_l_lamp_tail_rings": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_rings": {
+       "triangles": 1347
+      }
+     }
+    },
+    "lamp_rear_l_lens_tail": {
+     "parent": "LAMPS",
+     "role": "cover",
+     "materials": {
+      "lens_tail": {
+       "triangles": 800
+      }
+     }
+    },
+    "lamp_rear_l_black_plastic": {
+     "parent": "LAMPS",
+     "materials": {
+      "black_plastic": {
+       "triangles": 155
+      }
+     }
+    }
+   }
+  },
+  "lamp_rear_r": {
+   "group": "lamps",
+   "triangles": 27413,
+   "from": 364642,
+   "mm95": 1.46,
+   "mm99": 2.86,
+   "nodes": {
+    "lamp_rear_r_paint_black": {
+     "parent": "LAMPS",
+     "materials": {
+      "paint_black": {
+       "triangles": 1623
+      }
+     }
+    },
+    "lamp_rear_r_rubber": {
+     "parent": "LAMPS",
+     "materials": {
+      "rubber": {
+       "triangles": 1295
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_black": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_black": {
+       "triangles": 142
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_edge": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_edge": {
+       "triangles": 694
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_red": {
+     "parent": "LAMPS",
+     "role": "BRAKE_R (provisional)",
+     "materials": {
+      "lamp_tail_red": {
+       "triangles": 6786
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_spark": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_spark": {
+       "triangles": 3492
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_block": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_block": {
+       "triangles": 2022
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_mirror": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_mirror": {
+       "triangles": 1916
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_dark": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_dark": {
+       "triangles": 1378
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_wine": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_wine": {
+       "triangles": 1314
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_bar": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_bar": {
+       "triangles": 207
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_deep": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_deep": {
+       "triangles": 181
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_smoke": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_smoke": {
+       "triangles": 686
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_ring": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_ring": {
+       "triangles": 523
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_halo": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_halo": {
+       "triangles": 1467
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_rings_c": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_rings_c": {
+       "triangles": 639
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_rings_b": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_rings_b": {
+       "triangles": 743
+      }
+     }
+    },
+    "lamp_rear_r_lamp_tail_rings": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_tail_rings": {
+       "triangles": 1323
+      }
+     }
+    },
+    "lamp_rear_r_lens_tail": {
+     "parent": "LAMPS",
+     "role": "cover",
+     "materials": {
+      "lens_tail": {
+       "triangles": 829
+      }
+     }
+    },
+    "lamp_rear_r_black_plastic": {
+     "parent": "LAMPS",
+     "materials": {
+      "black_plastic": {
+       "triangles": 153
+      }
+     }
+    }
+   }
+  },
+  "fog_rear_l": {
+   "group": "lamps",
+   "triangles": 5579,
+   "from": 319194,
+   "mm95": 0.51,
+   "mm99": 0.75,
+   "nodes": {
+    "fog_rear_l_interior": {
+     "parent": "LAMPS",
+     "materials": {
+      "interior": {
+       "triangles": 2
+      }
+     }
+    },
+    "fog_rear_l_lamp_fog_frame": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_fog_frame": {
+       "triangles": 3364
+      }
+     }
+    },
+    "fog_rear_l_lamp_fog_red": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_fog_red": {
+       "triangles": 305
+      }
+     }
+    },
+    "fog_rear_l_lamp_fog_cup_red": {
+     "parent": "LAMPS",
+     "role": "FOG_REAR_L",
+     "materials": {
+      "lamp_fog_cup_red": {
+       "triangles": 730
+      }
+     }
+    },
+    "fog_rear_l_lens_fog": {
+     "parent": "LAMPS",
+     "role": "cover",
+     "materials": {
+      "lens_fog": {
+       "triangles": 1178
+      }
+     }
+    }
+   }
+  },
+  "fog_rear_r": {
+   "group": "lamps",
+   "triangles": 6006,
+   "from": 326160,
+   "mm95": 0.5,
+   "mm99": 0.75,
+   "nodes": {
+    "fog_rear_r_interior": {
+     "parent": "LAMPS",
+     "materials": {
+      "interior": {
+       "triangles": 2
+      }
+     }
+    },
+    "fog_rear_r_lamp_fog_frame": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_fog_frame": {
+       "triangles": 3358
+      }
+     }
+    },
+    "fog_rear_r_lamp_fog_red": {
+     "parent": "LAMPS",
+     "materials": {
+      "lamp_fog_red": {
+       "triangles": 308
+      }
+     }
+    },
+    "fog_rear_r_lamp_fog_cup_clear": {
+     "parent": "LAMPS",
+     "role": "REVERSE_R",
+     "materials": {
+      "lamp_fog_cup_clear": {
+       "triangles": 1186
+      }
+     }
+    },
+    "fog_rear_r_lens_fog": {
+     "parent": "LAMPS",
+     "role": "cover",
+     "materials": {
+      "lens_fog": {
+       "triangles": 1152
+      }
+     }
+    }
+   }
+  },
+  "liner_front_l": {
+   "group": "liners",
+   "triangles": 1063,
+   "from": 13976,
+   "mm95": 1.7,
+   "mm99": 2.26,
+   "nodes": {
+    "liner_front_l": {
+     "parent": "TRIM",
+     "materials": {
+      "liner_felt": {
+       "triangles": 571
+      },
+      "black_plastic": {
+       "triangles": 213
+      },
+      "interior": {
+       "triangles": 105
+      },
+      "steel": {
+       "triangles": 174
+      }
+     }
+    }
+   }
+  },
+  "liner_front_r": {
+   "group": "liners",
+   "triangles": 1072,
+   "from": 13976,
+   "mm95": 1.86,
+   "mm99": 2.44,
+   "nodes": {
+    "liner_front_r": {
+     "parent": "TRIM",
+     "materials": {
+      "liner_felt": {
+       "triangles": 572
+      },
+      "black_plastic": {
+       "triangles": 227
+      },
+      "interior": {
+       "triangles": 99
+      },
+      "steel": {
+       "triangles": 174
+      }
+     }
+    }
+   }
+  },
+  "liner_rear_l": {
+   "group": "liners",
+   "triangles": 756,
+   "from": 7536,
+   "mm95": 1.71,
+   "mm99": 2.18,
+   "nodes": {
+    "liner_rear_l": {
+     "parent": "TRIM",
+     "materials": {
+      "liner_felt": {
+       "triangles": 756
+      }
+     }
+    }
+   }
+  },
+  "liner_rear_r": {
+   "group": "liners",
+   "triangles": 774,
+   "from": 7536,
+   "mm95": 1.74,
+   "mm99": 2.34,
+   "nodes": {
+    "liner_rear_r": {
+     "parent": "TRIM",
+     "materials": {
+      "liner_felt": {
+       "triangles": 774
+      }
+     }
+    }
+   }
+  },
+  "gap_liner": {
+   "group": "liners",
+   "triangles": 4763,
+   "from": 42184,
+   "mm95": 1.9,
+   "mm99": 2.61,
+   "nodes": {
+    "gap_liner": {
+     "parent": "TRIM",
+     "materials": {
+      "interior": {
+       "triangles": 2528
+      },
+      "gap_shade": {
+       "triangles": 77
+      },
+      "paint": {
+       "triangles": 2158
+      }
+     }
+    }
+   }
+  },
+  "belt_seal": {
+   "group": "liners",
+   "triangles": 3973,
+   "from": 144488,
+   "mm95": 1.25,
+   "mm99": 1.7,
+   "nodes": {
+    "belt_seal": {
+     "parent": "TRIM",
+     "materials": {
+      "rubber": {
+       "triangles": 2720
+      },
+      "paint_black": {
+       "triangles": 1100
+      },
+      "paint": {
+       "triangles": 138
+      },
+      "interior": {
+       "triangles": 15
+      }
+     }
+    }
+   }
+  },
+  "cowl": {
+   "group": "liners",
+   "triangles": 1587,
+   "from": 89300,
+   "mm95": 1.29,
+   "mm99": 1.85,
+   "nodes": {
+    "cowl": {
+     "parent": "TRIM",
+     "materials": {
+      "black_plastic": {
+       "triangles": 876
+      },
+      "paint_black": {
+       "triangles": 332
+      },
+      "interior": {
+       "triangles": 197
+      },
+      "rubber": {
+       "triangles": 182
+      }
+     }
+    }
+   }
+  },
+  "wipers": {
+   "group": "liners",
+   "triangles": 882,
+   "from": 16370,
+   "mm95": 1.77,
+   "mm99": 2.63,
+   "nodes": {
+    "wiper_1": {
+     "parent": "WIPER_1",
+     "materials": {
+      "rubber": {
+       "triangles": 66
+      },
+      "black_plastic": {
+       "triangles": 360
+      },
+      "interior": {
+       "triangles": 12
+      }
+     }
+    },
+    "wiper_2": {
+     "parent": "WIPER_2",
+     "materials": {
+      "rubber": {
+       "triangles": 94
+      },
+      "black_plastic": {
+       "triangles": 338
+      },
+      "interior": {
+       "triangles": 12
+      }
+     }
+    }
+   }
+  },
+  "wheel_fl": {
+   "group": "rims",
+   "triangles": 13431,
+   "from": 330336,
+   "mm95": 0.78,
+   "mm99": 1.12,
+   "nodes": {
+    "wheel_fl": {
+     "parent": "RIM_LF",
+     "materials": {
+      "rim": {
+       "triangles": 11640
+      }
+     }
+    },
+    "wheel_fl_letter_dirt": {
+     "parent": "RIM_LF",
+     "materials": {
+      "grime": {
+       "triangles": 1199
+      }
+     }
+    },
+    "wheel_fl_barrel": {
+     "parent": "RIM_LF",
+     "materials": {
+      "rim_inner": {
+       "triangles": 474
+      }
+     }
+    },
+    "wheel_fl_valve": {
+     "parent": "RIM_LF",
+     "materials": {
+      "rubber": {
+       "triangles": 71
+      }
+     }
+    },
+    "wheel_fl_valve_tip": {
+     "parent": "RIM_LF",
+     "materials": {
+      "brass": {
+       "triangles": 47
+      }
+     }
+    }
+   }
+  },
+  "wheel_fr": {
+   "group": "rims",
+   "triangles": 13439,
+   "from": 330348,
+   "mm95": 0.75,
+   "mm99": 1.08,
+   "nodes": {
+    "wheel_fr": {
+     "parent": "RIM_RF",
+     "materials": {
+      "rim": {
+       "triangles": 11627
+      }
+     }
+    },
+    "wheel_fr_letter_dirt": {
+     "parent": "RIM_RF",
+     "materials": {
+      "grime": {
+       "triangles": 1207
+      }
+     }
+    },
+    "wheel_fr_barrel": {
+     "parent": "RIM_RF",
+     "materials": {
+      "rim_inner": {
+       "triangles": 479
+      }
+     }
+    },
+    "wheel_fr_valve": {
+     "parent": "RIM_RF",
+     "materials": {
+      "rubber": {
+       "triangles": 71
+      }
+     }
+    },
+    "wheel_fr_valve_tip": {
+     "parent": "RIM_RF",
+     "materials": {
+      "brass": {
+       "triangles": 55
+      }
+     }
+    }
+   }
+  },
+  "wheel_rl": {
+   "group": "rims",
+   "triangles": 13343,
+   "from": 330342,
+   "mm95": 0.77,
+   "mm99": 1.17,
+   "nodes": {
+    "wheel_rl": {
+     "parent": "RIM_LR",
+     "materials": {
+      "rim": {
+       "triangles": 11527
+      }
+     }
+    },
+    "wheel_rl_letter_dirt": {
+     "parent": "RIM_LR",
+     "materials": {
+      "grime": {
+       "triangles": 1212
+      }
+     }
+    },
+    "wheel_rl_barrel": {
+     "parent": "RIM_LR",
+     "materials": {
+      "rim_inner": {
+       "triangles": 489
+      }
+     }
+    },
+    "wheel_rl_valve": {
+     "parent": "RIM_LR",
+     "materials": {
+      "rubber": {
+       "triangles": 67
+      }
+     }
+    },
+    "wheel_rl_valve_tip": {
+     "parent": "RIM_LR",
+     "materials": {
+      "brass": {
+       "triangles": 48
+      }
+     }
+    }
+   }
+  },
+  "wheel_rr": {
+   "group": "rims",
+   "triangles": 13337,
+   "from": 330332,
+   "mm95": 0.79,
+   "mm99": 1.14,
+   "nodes": {
+    "wheel_rr": {
+     "parent": "RIM_RR",
+     "materials": {
+      "rim": {
+       "triangles": 11503
+      }
+     }
+    },
+    "wheel_rr_letter_dirt": {
+     "parent": "RIM_RR",
+     "materials": {
+      "grime": {
+       "triangles": 1219
+      }
+     }
+    },
+    "wheel_rr_barrel": {
+     "parent": "RIM_RR",
+     "materials": {
+      "rim_inner": {
+       "triangles": 490
+      }
+     }
+    },
+    "wheel_rr_valve": {
+     "parent": "RIM_RR",
+     "materials": {
+      "rubber": {
+       "triangles": 76
+      }
+     }
+    },
+    "wheel_rr_valve_tip": {
+     "parent": "RIM_RR",
+     "materials": {
+      "brass": {
+       "triangles": 49
+      }
+     }
+    }
+   }
+  },
+  "brake_fl": {
+   "group": "brakes",
+   "triangles": 10114,
+   "from": 157193,
+   "mm95": 1.62,
+   "mm99": 2.48,
+   "nodes": {
+    "brake_fl_disc": {
+     "parent": "DISC_LF",
+     "materials": {
+      "disc": {
+       "triangles": 3787,
+       "uv": true
+      }
+     }
+    },
+    "brake_fl_grooves": {
+     "parent": "DISC_LF",
+     "materials": {
+      "rust": {
+       "triangles": 1370
+      }
+     }
+    },
+    "brake_fl_disc_ring": {
+     "parent": "DISC_LF",
+     "materials": {
+      "alloy": {
+       "triangles": 163
+      }
+     }
+    },
+    "brake_fl_bell_marks": {
+     "parent": "DISC_LF",
+     "materials": {
+      "decal_silver": {
+       "triangles": 186
+      }
+     }
+    },
+    "brake_fl_bell": {
+     "parent": "DISC_LF",
+     "materials": {
+      "black_plastic": {
+       "triangles": 1069
+      }
+     }
+    },
+    "brake_fl_bobbins": {
+     "parent": "DISC_LF",
+     "materials": {
+      "bobbin": {
+       "triangles": 104
+      }
+     }
+    },
+    "brake_fl_bobbin_screws": {
+     "parent": "DISC_LF",
+     "materials": {
+      "black_plastic": {
+       "triangles": 336
+      }
+     }
+    },
+    "brake_fl_caliper": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "caliper": {
+       "triangles": 1353
+      }
+     }
+    },
+    "brake_fl_logo": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "decal_silver": {
+       "triangles": 1172
+      }
+     }
+    },
+    "brake_fl_bolts": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "steel": {
+       "triangles": 60
+      }
+     }
+    },
+    "brake_fl_washers": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "black_plastic": {
+       "triangles": 53
+      }
+     }
+    },
+    "brake_fl_line": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "steel": {
+       "triangles": 106
+      }
+     }
+    },
+    "brake_fl_caps": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "rubber": {
+       "triangles": 27
+      }
+     }
+    },
+    "brake_fl_pads": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "pad_blue": {
+       "triangles": 88
+      }
+     }
+    },
+    "brake_fl_linings": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "interior": {
+       "triangles": 46
+      }
+     }
+    },
+    "brake_fl_pistons": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "black_plastic": {
+       "triangles": 194
+      }
+     }
+    }
+   }
+  },
+  "brake_fr": {
+   "group": "brakes",
+   "triangles": 10050,
+   "from": 157187,
+   "mm95": 1.64,
+   "mm99": 2.42,
+   "nodes": {
+    "brake_fr_disc": {
+     "parent": "DISC_RF",
+     "materials": {
+      "disc": {
+       "triangles": 3774,
+       "uv": true
+      }
+     }
+    },
+    "brake_fr_grooves": {
+     "parent": "DISC_RF",
+     "materials": {
+      "rust": {
+       "triangles": 1364
+      }
+     }
+    },
+    "brake_fr_disc_ring": {
+     "parent": "DISC_RF",
+     "materials": {
+      "alloy": {
+       "triangles": 172
+      }
+     }
+    },
+    "brake_fr_bell_marks": {
+     "parent": "DISC_RF",
+     "materials": {
+      "decal_silver": {
+       "triangles": 182
+      }
+     }
+    },
+    "brake_fr_bell": {
+     "parent": "DISC_RF",
+     "materials": {
+      "black_plastic": {
+       "triangles": 1028
+      }
+     }
+    },
+    "brake_fr_bobbins": {
+     "parent": "DISC_RF",
+     "materials": {
+      "bobbin": {
+       "triangles": 106
+      }
+     }
+    },
+    "brake_fr_bobbin_screws": {
+     "parent": "DISC_RF",
+     "materials": {
+      "black_plastic": {
+       "triangles": 346
+      }
+     }
+    },
+    "brake_fr_caliper": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "caliper": {
+       "triangles": 1316
+      }
+     }
+    },
+    "brake_fr_logo": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "decal_silver": {
+       "triangles": 1182
+      }
+     }
+    },
+    "brake_fr_bolts": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "steel": {
+       "triangles": 56
+      }
+     }
+    },
+    "brake_fr_washers": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "black_plastic": {
+       "triangles": 59
+      }
+     }
+    },
+    "brake_fr_line": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "steel": {
+       "triangles": 109
+      }
+     }
+    },
+    "brake_fr_caps": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "rubber": {
+       "triangles": 26
+      }
+     }
+    },
+    "brake_fr_pads": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "pad_blue": {
+       "triangles": 92
+      }
+     }
+    },
+    "brake_fr_linings": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "interior": {
+       "triangles": 50
+      }
+     }
+    },
+    "brake_fr_pistons": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "black_plastic": {
+       "triangles": 188
+      }
+     }
+    }
+   }
+  },
+  "brake_rl": {
+   "group": "brakes",
+   "triangles": 4626,
+   "from": 90662,
+   "mm95": 1.72,
+   "mm99": 2.42,
+   "nodes": {
+    "brake_rl_disc": {
+     "parent": "DISC_LR",
+     "materials": {
+      "disc": {
+       "triangles": 1162,
+       "uv": true
+      }
+     }
+    },
+    "brake_rl_rust": {
+     "parent": "DISC_LR",
+     "materials": {
+      "rust": {
+       "triangles": 616
+      }
+     }
+    },
+    "brake_rl_hat": {
+     "parent": "DISC_LR",
+     "materials": {
+      "hat": {
+       "triangles": 103
+      }
+     }
+    },
+    "brake_rl_face": {
+     "parent": "DISC_LR",
+     "materials": {
+      "cast": {
+       "triangles": 25
+      }
+     }
+    },
+    "brake_rl_caliper": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "caliper": {
+       "triangles": 934
+      }
+     }
+    },
+    "brake_rl_pads": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "pad_blue": {
+       "triangles": 174
+      }
+     }
+    },
+    "brake_rl_pad_text": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "decal_silver": {
+       "triangles": 597
+      }
+     }
+    },
+    "brake_rl_linings": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "interior": {
+       "triangles": 50
+      }
+     }
+    },
+    "brake_rl_boots": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "rubber": {
+       "triangles": 226
+      }
+     }
+    },
+    "brake_rl_pins": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "steel": {
+       "triangles": 124
+      }
+     }
+    },
+    "brake_rl_lever": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "cast": {
+       "triangles": 360
+      }
+     }
+    },
+    "brake_rl_shield": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "rust": {
+       "triangles": 255
+      }
+     }
+    }
+   }
+  },
+  "brake_rr": {
+   "group": "brakes",
+   "triangles": 4610,
+   "from": 90662,
+   "mm95": 1.72,
+   "mm99": 2.44,
+   "nodes": {
+    "brake_rr_disc": {
+     "parent": "DISC_RR",
+     "materials": {
+      "disc": {
+       "triangles": 1147,
+       "uv": true
+      }
+     }
+    },
+    "brake_rr_rust": {
+     "parent": "DISC_RR",
+     "materials": {
+      "rust": {
+       "triangles": 609
+      }
+     }
+    },
+    "brake_rr_hat": {
+     "parent": "DISC_RR",
+     "materials": {
+      "hat": {
+       "triangles": 112
+      }
+     }
+    },
+    "brake_rr_face": {
+     "parent": "DISC_RR",
+     "materials": {
+      "cast": {
+       "triangles": 24
+      }
+     }
+    },
+    "brake_rr_caliper": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "caliper": {
+       "triangles": 940
+      }
+     }
+    },
+    "brake_rr_pads": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "pad_blue": {
+       "triangles": 178
+      }
+     }
+    },
+    "brake_rr_pad_text": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "decal_silver": {
+       "triangles": 596
+      }
+     }
+    },
+    "brake_rr_linings": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "interior": {
+       "triangles": 48
+      }
+     }
+    },
+    "brake_rr_boots": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "rubber": {
+       "triangles": 220
+      }
+     }
+    },
+    "brake_rr_pins": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "steel": {
+       "triangles": 124
+      }
+     }
+    },
+    "brake_rr_lever": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "cast": {
+       "triangles": 358
+      }
+     }
+    },
+    "brake_rr_shield": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "rust": {
+       "triangles": 254
+      }
+     }
+    }
+   }
+  },
+  "nuts_fl": {
+   "group": "hubs",
+   "triangles": 322,
+   "from": 11768,
+   "mm95": 2.01,
+   "mm99": 2.96,
+   "nodes": {
+    "nuts_fl": {
+     "parent": "RIM_LF",
+     "materials": {
+      "paint_black": {
+       "triangles": 322
+      }
+     }
+    }
+   }
+  },
+  "nuts_fr": {
+   "group": "hubs",
+   "triangles": 320,
+   "from": 11768,
+   "mm95": 2.07,
+   "mm99": 2.91,
+   "nodes": {
+    "nuts_fr": {
+     "parent": "RIM_RF",
+     "materials": {
+      "paint_black": {
+       "triangles": 320
+      }
+     }
+    }
+   }
+  },
+  "nuts_rl": {
+   "group": "hubs",
+   "triangles": 310,
+   "from": 11768,
+   "mm95": 1.94,
+   "mm99": 3.22,
+   "nodes": {
+    "nuts_rl": {
+     "parent": "RIM_LR",
+     "materials": {
+      "paint_black": {
+       "triangles": 310
+      }
+     }
+    }
+   }
+  },
+  "nuts_rr": {
+   "group": "hubs",
+   "triangles": 322,
+   "from": 11768,
+   "mm95": 1.86,
+   "mm99": 2.77,
+   "nodes": {
+    "nuts_rr": {
+     "parent": "RIM_RR",
+     "materials": {
+      "paint_black": {
+       "triangles": 322
+      }
+     }
+    }
+   }
+  },
+  "cap_fl": {
+   "group": "hubs",
+   "triangles": 1182,
+   "from": 16019,
+   "mm95": 1.96,
+   "mm99": 2.51,
+   "nodes": {
+    "cap_fl": {
+     "parent": "RIM_LF",
+     "materials": {
+      "carbon": {
+       "triangles": 109
+      }
+     }
+    },
+    "cap_fl_ring": {
+     "parent": "RIM_LF",
+     "materials": {
+      "paint_black": {
+       "triangles": 52
+      }
+     }
+    },
+    "cap_fl_logo": {
+     "parent": "RIM_LF",
+     "materials": {
+      "decal_silver": {
+       "triangles": 1021
+      }
+     }
+    }
+   }
+  },
+  "cap_fr": {
+   "group": "hubs",
+   "triangles": 1158,
+   "from": 16019,
+   "mm95": 2.1,
+   "mm99": 2.63,
+   "nodes": {
+    "cap_fr": {
+     "parent": "RIM_RF",
+     "materials": {
+      "carbon": {
+       "triangles": 81
+      }
+     }
+    },
+    "cap_fr_ring": {
+     "parent": "RIM_RF",
+     "materials": {
+      "paint_black": {
+       "triangles": 59
+      }
+     }
+    },
+    "cap_fr_logo": {
+     "parent": "RIM_RF",
+     "materials": {
+      "decal_silver": {
+       "triangles": 1018
+      }
+     }
+    }
+   }
+  },
+  "cap_rl": {
+   "group": "hubs",
+   "triangles": 1183,
+   "from": 16019,
+   "mm95": 1.98,
+   "mm99": 2.67,
+   "nodes": {
+    "cap_rl": {
+     "parent": "RIM_LR",
+     "materials": {
+      "carbon": {
+       "triangles": 118
+      }
+     }
+    },
+    "cap_rl_ring": {
+     "parent": "RIM_LR",
+     "materials": {
+      "paint_black": {
+       "triangles": 47
+      }
+     }
+    },
+    "cap_rl_logo": {
+     "parent": "RIM_LR",
+     "materials": {
+      "decal_silver": {
+       "triangles": 1018
+      }
+     }
+    }
+   }
+  },
+  "cap_rr": {
+   "group": "hubs",
+   "triangles": 1183,
+   "from": 16019,
+   "mm95": 1.97,
+   "mm99": 2.46,
+   "nodes": {
+    "cap_rr": {
+     "parent": "RIM_RR",
+     "materials": {
+      "carbon": {
+       "triangles": 113
+      }
+     }
+    },
+    "cap_rr_ring": {
+     "parent": "RIM_RR",
+     "materials": {
+      "paint_black": {
+       "triangles": 53
+      }
+     }
+    },
+    "cap_rr_logo": {
+     "parent": "RIM_RR",
+     "materials": {
+      "decal_silver": {
+       "triangles": 1017
+      }
+     }
+    }
+   }
+  },
+  "hub_fl": {
+   "group": "hubs",
+   "triangles": 1170,
+   "from": 42940,
+   "mm95": 1.72,
+   "mm99": 2.47,
+   "nodes": {
+    "hub_fl_grease": {
+     "parent": "RIM_LF",
+     "materials": {
+      "copper": {
+       "triangles": 34
+      }
+     }
+    },
+    "hub_fl_face": {
+     "parent": "RIM_LF",
+     "materials": {
+      "cast": {
+       "triangles": 22
+      }
+     }
+    },
+    "hub_fl_ring": {
+     "parent": "RIM_LF",
+     "materials": {
+      "rust": {
+       "triangles": 77
+      }
+     }
+    },
+    "hub_fl_nut": {
+     "parent": "RIM_LF",
+     "materials": {
+      "zinc": {
+       "triangles": 102
+      }
+     }
+    },
+    "hub_fl_shaft_end": {
+     "parent": "RIM_LF",
+     "materials": {
+      "cast": {
+       "triangles": 32
+      }
+     }
+    },
+    "hub_fl_studs": {
+     "parent": "RIM_LF",
+     "materials": {
+      "stud": {
+       "triangles": 903
+      }
+     }
+    }
+   }
+  },
+  "hub_fr": {
+   "group": "hubs",
+   "triangles": 1177,
+   "from": 42938,
+   "mm95": 1.59,
+   "mm99": 2.41,
+   "nodes": {
+    "hub_fr_grease": {
+     "parent": "RIM_RF",
+     "materials": {
+      "copper": {
+       "triangles": 36
+      }
+     }
+    },
+    "hub_fr_face": {
+     "parent": "RIM_RF",
+     "materials": {
+      "cast": {
+       "triangles": 22
+      }
+     }
+    },
+    "hub_fr_ring": {
+     "parent": "RIM_RF",
+     "materials": {
+      "rust": {
+       "triangles": 84
+      }
+     }
+    },
+    "hub_fr_nut": {
+     "parent": "RIM_RF",
+     "materials": {
+      "zinc": {
+       "triangles": 109
+      }
+     }
+    },
+    "hub_fr_shaft_end": {
+     "parent": "RIM_RF",
+     "materials": {
+      "cast": {
+       "triangles": 30
+      }
+     }
+    },
+    "hub_fr_studs": {
+     "parent": "RIM_RF",
+     "materials": {
+      "stud": {
+       "triangles": 896
+      }
+     }
+    }
+   }
+  },
+  "hub_rl": {
+   "group": "hubs",
+   "triangles": 1038,
+   "from": 39583,
+   "mm95": 1.54,
+   "mm99": 2.4,
+   "nodes": {
+    "hub_rl_grease": {
+     "parent": "RIM_LR",
+     "materials": {
+      "copper": {
+       "triangles": 40
+      }
+     }
+    },
+    "hub_rl_screw_edge": {
+     "parent": "RIM_LR",
+     "materials": {
+      "rust": {
+       "triangles": 10
+      }
+     }
+    },
+    "hub_rl_ring": {
+     "parent": "RIM_LR",
+     "materials": {
+      "rust": {
+       "triangles": 90
+      }
+     }
+    },
+    "hub_rl_cap": {
+     "parent": "RIM_LR",
+     "materials": {
+      "cast": {
+       "triangles": 13
+      }
+     }
+    },
+    "hub_rl_studs": {
+     "parent": "RIM_LR",
+     "materials": {
+      "stud": {
+       "triangles": 885
+      }
+     }
+    }
+   }
+  },
+  "hub_rr": {
+   "group": "hubs",
+   "triangles": 1069,
+   "from": 39580,
+   "mm95": 1.54,
+   "mm99": 2.42,
+   "nodes": {
+    "hub_rr_grease": {
+     "parent": "RIM_RR",
+     "materials": {
+      "copper": {
+       "triangles": 41
+      }
+     }
+    },
+    "hub_rr_screw_edge": {
+     "parent": "RIM_RR",
+     "materials": {
+      "rust": {
+       "triangles": 10
+      }
+     }
+    },
+    "hub_rr_ring": {
+     "parent": "RIM_RR",
+     "materials": {
+      "rust": {
+       "triangles": 82
+      }
+     }
+    },
+    "hub_rr_cap": {
+     "parent": "RIM_RR",
+     "materials": {
+      "cast": {
+       "triangles": 16
+      }
+     }
+    },
+    "hub_rr_studs": {
+     "parent": "RIM_RR",
+     "materials": {
+      "stud": {
+       "triangles": 920
+      }
+     }
+    }
+   }
+  },
+  "strut_fl": {
+   "group": "hubs",
+   "triangles": 6066,
+   "from": 140896,
+   "mm95": 2.57,
+   "mm99": 3.12,
+   "nodes": {
+    "strut_fl_cooling_hoses": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "hose_black": {
+       "triangles": 1514
+      }
+     }
+    },
+    "strut_fl_strut": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "steel": {
+       "triangles": 1332
+      }
+     }
+    },
+    "strut_fl_boots": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "black_plastic": {
+       "triangles": 911
+      }
+     }
+    },
+    "strut_fl_spring": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "spring_yellow": {
+       "triangles": 658
+      }
+     }
+    },
+    "strut_fl_collar": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "collar_purple": {
+       "triangles": 312
+      }
+     }
+    },
+    "strut_fl_knuckle": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "cast": {
+       "triangles": 900
+      }
+     }
+    },
+    "strut_fl_joints": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "alloy": {
+       "triangles": 276
+      }
+     }
+    },
+    "strut_fl_hose": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "rubber": {
+       "triangles": 98
+      }
+     }
+    },
+    "strut_fl_shield": {
+     "parent": "SUSP_LF",
+     "materials": {
+      "interior": {
+       "triangles": 65
+      }
+     }
+    }
+   }
+  },
+  "strut_fr": {
+   "group": "hubs",
+   "triangles": 6085,
+   "from": 140896,
+   "mm95": 2.63,
+   "mm99": 3.31,
+   "nodes": {
+    "strut_fr_cooling_hoses": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "hose_black": {
+       "triangles": 1506
+      }
+     }
+    },
+    "strut_fr_strut": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "steel": {
+       "triangles": 1336
+      }
+     }
+    },
+    "strut_fr_boots": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "black_plastic": {
+       "triangles": 928
+      }
+     }
+    },
+    "strut_fr_spring": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "spring_yellow": {
+       "triangles": 650
+      }
+     }
+    },
+    "strut_fr_collar": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "collar_purple": {
+       "triangles": 311
+      }
+     }
+    },
+    "strut_fr_knuckle": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "cast": {
+       "triangles": 906
+      }
+     }
+    },
+    "strut_fr_joints": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "alloy": {
+       "triangles": 273
+      }
+     }
+    },
+    "strut_fr_hose": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "rubber": {
+       "triangles": 108
+      }
+     }
+    },
+    "strut_fr_shield": {
+     "parent": "SUSP_RF",
+     "materials": {
+      "interior": {
+       "triangles": 67
+      }
+     }
+    }
+   }
+  },
+  "strut_rl": {
+   "group": "hubs",
+   "triangles": 3558,
+   "from": 67340,
+   "mm95": 2.14,
+   "mm99": 3.08,
+   "nodes": {
+    "strut_rl_spring": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "spring_yellow": {
+       "triangles": 892
+      }
+     }
+    },
+    "strut_rl_collar": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "collar_purple": {
+       "triangles": 308
+      }
+     }
+    },
+    "strut_rl_damper": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "steel": {
+       "triangles": 911
+      }
+     }
+    },
+    "strut_rl_arms": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "black_plastic": {
+       "triangles": 288
+      }
+     }
+    },
+    "strut_rl_trailing_arm": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "cast": {
+       "triangles": 1015
+      }
+     }
+    },
+    "strut_rl_upper_link": {
+     "parent": "SUSP_LR",
+     "materials": {
+      "alloy": {
+       "triangles": 144
+      }
+     }
+    }
+   }
+  },
+  "strut_rr": {
+   "group": "hubs",
+   "triangles": 3584,
+   "from": 67340,
+   "mm95": 2.22,
+   "mm99": 3.07,
+   "nodes": {
+    "strut_rr_spring": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "spring_yellow": {
+       "triangles": 908
+      }
+     }
+    },
+    "strut_rr_collar": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "collar_purple": {
+       "triangles": 308
+      }
+     }
+    },
+    "strut_rr_damper": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "steel": {
+       "triangles": 921
+      }
+     }
+    },
+    "strut_rr_arms": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "black_plastic": {
+       "triangles": 270
+      }
+     }
+    },
+    "strut_rr_trailing_arm": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "cast": {
+       "triangles": 1037
+      }
+     }
+    },
+    "strut_rr_upper_link": {
+     "parent": "SUSP_RR",
+     "materials": {
+      "alloy": {
+       "triangles": 140
+      }
+     }
+    }
+   }
+  },
+  "dash": {
+   "group": "dash",
+   "triangles": 51464,
+   "from": 314105,
+   "mm95": 0.67,
+   "mm99": 0.92,
+   "nodes": {
+    "dash_pad": {
+     "parent": "CABIN",
+     "materials": {
+      "recess_black": {
+       "triangles": 310
+      },
+      "dash_grain": {
+       "triangles": 1594
+      }
+     }
+    },
+    "dash_speedo": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 574
+      },
+      "satin_grey": {
+       "triangles": 304
+      },
+      "smooth_black": {
+       "triangles": 718
+      },
+      "dial_face": {
+       "triangles": 1312
+      },
+      "satin_silver": {
+       "triangles": 238
+      },
+      "dial_grey": {
+       "triangles": 358
+      },
+      "dial_white": {
+       "triangles": 573
+      },
+      "dial_dim": {
+       "triangles": 205
+      },
+      "paint_black": {
+       "triangles": 20
+      }
+     }
+    },
+    "needle_speed": {
+     "parent": "ARROW_SPEED",
+     "materials": {
+      "dial_red": {
+       "triangles": 6
+      }
+     }
+    },
+    "dash_top_vent": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 784
+      },
+      "smooth_black": {
+       "triangles": 1264
+      },
+      "recess_black": {
+       "triangles": 94
+      }
+     }
+    },
+    "dash_sensor": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 182
+      },
+      "paint_black": {
+       "triangles": 146
+      }
+     }
+    },
+    "dash_strip": {
+     "parent": "CABIN",
+     "materials": {
+      "paint_black": {
+       "triangles": 340
+      }
+     }
+    },
+    "dash_tray": {
+     "parent": "CABIN",
+     "materials": {
+      "dash_grain": {
+       "triangles": 448
+      }
+     }
+    },
+    "dash_lower": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 980
+      }
+     }
+    },
+    "dash_backing": {
+     "parent": "CABIN",
+     "materials": {
+      "recess_black": {
+       "triangles": 76
+      },
+      "black_plastic": {
+       "triangles": 204
+      }
+     }
+    },
+    "dash_strip_letters": {
+     "parent": "CABIN",
+     "materials": {
+      "decal_red": {
+       "triangles": 30
+      },
+      "decal_white": {
+       "triangles": 536
+      }
+     }
+    },
+    "dash_glovebox_button": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 214
+      },
+      "chrome": {
+       "triangles": 334
+      }
+     }
+    },
+    "dash_vent_mid_l": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 982
+      },
+      "satin_grey": {
+       "triangles": 148
+      },
+      "recess_black": {
+       "triangles": 118
+      },
+      "dial_white": {
+       "triangles": 22
+      }
+     }
+    },
+    "dash_vent_mid_r": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 978
+      },
+      "satin_grey": {
+       "triangles": 158
+      },
+      "recess_black": {
+       "triangles": 116
+      },
+      "dial_white": {
+       "triangles": 18
+      }
+     }
+    },
+    "dash_vent_end_l": {
+     "parent": "CABIN",
+     "materials": {
+      "satin_silver": {
+       "triangles": 364
+      },
+      "recess_black": {
+       "triangles": 184
+      },
+      "smooth_black": {
+       "triangles": 500
+      }
+     }
+    },
+    "dash_gauge_oil": {
+     "parent": "CABIN",
+     "materials": {
+      "dial_white": {
+       "triangles": 748
+      },
+      "gauge_face": {
+       "triangles": 32
+      },
+      "dial_teal": {
+       "triangles": 476
+      },
+      "dial_teal_dim": {
+       "triangles": 270
+      },
+      "smooth_black": {
+       "triangles": 50
+      }
+     }
+    },
+    "dash_gauge_oil_glass": {
+     "parent": "CABIN",
+     "materials": {
+      "glass": {
+       "triangles": 26
+      }
+     }
+    },
+    "needle_oil": {
+     "parent": "CABIN",
+     "role": "oil needle, stands still in the first version",
+     "materials": {
+      "dial_red": {
+       "triangles": 4
+      }
+     }
+    },
+    "dash_end_l": {
+     "parent": "CABIN",
+     "materials": {
+      "soft_grain": {
+       "triangles": 940
+      },
+      "smooth_black": {
+       "triangles": 744
+      },
+      "recess_black": {
+       "triangles": 76
+      }
+     }
+    },
+    "dash_tweeter_l": {
+     "parent": "CABIN",
+     "materials": {
+      "paint_black": {
+       "triangles": 336
+      },
+      "recess_black": {
+       "triangles": 26
+      },
+      "smooth_black": {
+       "triangles": 3808
+      },
+      "satin_silver": {
+       "triangles": 162
+      },
+      "dial_white": {
+       "triangles": 384
+      }
+     }
+    },
+    "dash_vent_end_r": {
+     "parent": "CABIN",
+     "materials": {
+      "satin_silver": {
+       "triangles": 358
+      },
+      "recess_black": {
+       "triangles": 134
+      },
+      "smooth_black": {
+       "triangles": 592
+      },
+      "dial_white": {
+       "triangles": 20
+      }
+     }
+    },
+    "dash_end_r": {
+     "parent": "CABIN",
+     "materials": {
+      "soft_grain": {
+       "triangles": 978
+      },
+      "smooth_black": {
+       "triangles": 696
+      },
+      "recess_black": {
+       "triangles": 82
+      }
+     }
+    },
+    "dash_tweeter_r": {
+     "parent": "CABIN",
+     "materials": {
+      "paint_black": {
+       "triangles": 322
+      },
+      "recess_black": {
+       "triangles": 26
+      },
+      "smooth_black": {
+       "triangles": 3786
+      },
+      "satin_silver": {
+       "triangles": 166
+      },
+      "dial_white": {
+       "triangles": 112
+      }
+     }
+    },
+    "dash_pillar_foot_r": {
+     "parent": "CABIN",
+     "materials": {
+      "headliner": {
+       "triangles": 518
+      }
+     }
+    },
+    "dash_kick_panel_r": {
+     "parent": "CABIN",
+     "materials": {
+      "soft_grain": {
+       "triangles": 320
+      },
+      "recess_black": {
+       "triangles": 72
+      }
+     }
+    },
+    "dash_pillar_foot_l": {
+     "parent": "CABIN",
+     "materials": {
+      "headliner": {
+       "triangles": 480
+      }
+     }
+    },
+    "dash_kick_panel_l": {
+     "parent": "CABIN",
+     "materials": {
+      "soft_grain": {
+       "triangles": 322
+      },
+      "recess_black": {
+       "triangles": 64
+      }
+     }
+    },
+    "dash_fuse_cover": {
+     "parent": "CABIN",
+     "materials": {
+      "soft_grain": {
+       "triangles": 36
+      },
+      "smooth_black": {
+       "triangles": 246
+      }
+     }
+    },
+    "dash_speedo_glass": {
+     "parent": "CABIN",
+     "materials": {
+      "glass": {
+       "triangles": 308
+      }
+     }
+    },
+    "dash_phone_mount": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 776
+      },
+      "decal_yellow": {
+       "triangles": 432
+      },
+      "recess_black": {
+       "triangles": 146
+      },
+      "paint_black": {
+       "triangles": 98
+      },
+      "satin_silver": {
+       "triangles": 178
+      }
+     }
+    },
+    "dash_rev": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 1718
+      },
+      "chrome": {
+       "triangles": 574
+      },
+      "rev_face": {
+       "triangles": 180
+      },
+      "dial_white": {
+       "triangles": 416
+      },
+      "dial_red": {
+       "triangles": 122
+      },
+      "dial_dim": {
+       "triangles": 116
+      },
+      "dial_face": {
+       "triangles": 230
+      },
+      "recess_black": {
+       "triangles": 12
+      },
+      "paint_black": {
+       "triangles": 100
+      }
+     }
+    },
+    "needle_rpm": {
+     "parent": "ARROW_RPM",
+     "materials": {
+      "smooth_black": {
+       "triangles": 86
+      },
+      "dial_orange": {
+       "triangles": 4
+      }
+     }
+    },
+    "dash_rev_shift_light": {
+     "parent": "CABIN",
+     "role": "shift light",
+     "materials": {
+      "lens_red": {
+       "triangles": 62
+      }
+     }
+    },
+    "dash_rev_glass": {
+     "parent": "CABIN",
+     "materials": {
+      "glass": {
+       "triangles": 64
+      }
+     }
+    },
+    "dash_column": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 920
+      },
+      "smooth_black": {
+       "triangles": 518
+      },
+      "recess_black": {
+       "triangles": 140
+      }
+     }
+    },
+    "dash_scangauge": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 172
+      },
+      "recess_black": {
+       "triangles": 664
+      },
+      "lcd": {
+       "triangles": 4
+      },
+      "dial_white": {
+       "triangles": 354
+      },
+      "dial_red": {
+       "triangles": 158
+      }
+     }
+    },
+    "dash_boost_controller": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 212
+      },
+      "paint_black": {
+       "triangles": 142
+      }
+     }
+    },
+    "dash_stack_cheeks": {
+     "parent": "CABIN",
+     "materials": {
+      "dash_grain": {
+       "triangles": 720
+      }
+     }
+    },
+    "dash_stack": {
+     "parent": "CABIN",
+     "materials": {
+      "recess_black": {
+       "triangles": 414
+      },
+      "smooth_black": {
+       "triangles": 1798
+      },
+      "satin_silver": {
+       "triangles": 184
+      },
+      "black_plastic": {
+       "triangles": 1988
+      },
+      "dial_white": {
+       "triangles": 842
+      },
+      "dial_red": {
+       "triangles": 2
+      },
+      "chrome": {
+       "triangles": 656
+      },
+      "display_red": {
+       "triangles": 60
+      },
+      "anodised_red": {
+       "triangles": 150
+      }
+     }
+    },
+    "dash_start": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 180
+      },
+      "black_plastic": {
+       "triangles": 84
+      },
+      "dial_white": {
+       "triangles": 146
+      }
+     }
+    },
+    "dash_stalks": {
+     "parent": "CABIN",
+     "materials": {
+      "paint_black": {
+       "triangles": 248
+      },
+      "smooth_black": {
+       "triangles": 1382
+      },
+      "dial_white": {
+       "triangles": 860
+      }
+     }
+    }
+   }
+  },
+  "steering_wheel": {
+   "group": "dash",
+   "triangles": 10088,
+   "from": 62686,
+   "mm95": 0.61,
+   "mm99": 0.86,
+   "nodes": {
+    "steering_wheel_rim": {
+     "parent": "STEER_HR",
+     "materials": {
+      "suede": {
+       "triangles": 3392,
+       "uv": true
+      },
+      "recess_black": {
+       "triangles": 980
+      }
+     }
+    },
+    "steering_wheel_marker": {
+     "parent": "STEER_HR",
+     "materials": {
+      "suede_yellow": {
+       "triangles": 180
+      }
+     }
+    },
+    "steering_wheel_spokes": {
+     "parent": "STEER_HR",
+     "materials": {
+      "suede": {
+       "triangles": 1276,
+       "uv": true
+      },
+      "recess_black": {
+       "triangles": 448
+      }
+     }
+    },
+    "steering_wheel_plate": {
+     "parent": "STEER_HR",
+     "materials": {
+      "smooth_black": {
+       "triangles": 520
+      }
+     }
+    },
+    "steering_wheel_bolts": {
+     "parent": "STEER_HR",
+     "materials": {
+      "recess_black": {
+       "triangles": 460
+      },
+      "smooth_black": {
+       "triangles": 1760
+      }
+     }
+    },
+    "steering_wheel_label": {
+     "parent": "STEER_HR",
+     "materials": {
+      "decal_yellow": {
+       "triangles": 126
+      },
+      "decal_black": {
+       "triangles": 168
+      }
+     }
+    },
+    "steering_wheel_hub": {
+     "parent": "STEER_HR",
+     "materials": {
+      "smooth_black": {
+       "triangles": 778
+      }
+     }
+    }
+   }
+  },
+  "door_cards": {
+   "group": "cabin",
+   "triangles": 22618,
+   "from": 152438,
+   "mm95": 0.89,
+   "mm99": 2.66,
+   "nodes": {
+    "door_card_l": {
+     "parent": "CABIN",
+     "materials": {
+      "dash_grain": {
+       "triangles": 3154
+      },
+      "black_plastic": {
+       "triangles": 130
+      },
+      "rubber": {
+       "triangles": 124
+      }
+     }
+    },
+    "door_card_r": {
+     "parent": "CABIN",
+     "materials": {
+      "dash_grain": {
+       "triangles": 3058
+      },
+      "black_plastic": {
+       "triangles": 136
+      },
+      "rubber": {
+       "triangles": 108
+      }
+     }
+    },
+    "door_card_band_l": {
+     "parent": "CABIN",
+     "materials": {
+      "paint_black": {
+       "triangles": 728
+      }
+     }
+    },
+    "door_card_band_r": {
+     "parent": "CABIN",
+     "materials": {
+      "paint_black": {
+       "triangles": 688
+      }
+     }
+    },
+    "door_pull_l": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 498
+      },
+      "satin_silver": {
+       "triangles": 212
+      },
+      "recess_black": {
+       "triangles": 98
+      },
+      "smooth_black": {
+       "triangles": 184
+      }
+     }
+    },
+    "door_pull_r": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 500
+      },
+      "satin_silver": {
+       "triangles": 224
+      },
+      "recess_black": {
+       "triangles": 102
+      },
+      "smooth_black": {
+       "triangles": 200
+      }
+     }
+    },
+    "door_mid_l": {
+     "parent": "CABIN",
+     "materials": {
+      "dash_grain": {
+       "triangles": 578
+      },
+      "satin_silver": {
+       "triangles": 368
+      },
+      "recess_black": {
+       "triangles": 54
+      },
+      "smooth_black": {
+       "triangles": 412
+      }
+     }
+    },
+    "door_mid_r": {
+     "parent": "CABIN",
+     "materials": {
+      "dash_grain": {
+       "triangles": 554
+      },
+      "satin_silver": {
+       "triangles": 374
+      },
+      "recess_black": {
+       "triangles": 68
+      },
+      "smooth_black": {
+       "triangles": 374
+      }
+     }
+    },
+    "door_low_l": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 784
+      },
+      "satin_silver": {
+       "triangles": 332
+      },
+      "recess_black": {
+       "triangles": 70
+      },
+      "smooth_black": {
+       "triangles": 524
+      }
+     }
+    },
+    "door_low_r": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 796
+      },
+      "satin_silver": {
+       "triangles": 330
+      },
+      "recess_black": {
+       "triangles": 72
+      },
+      "smooth_black": {
+       "triangles": 498
+      }
+     }
+    },
+    "door_pull_strap_l": {
+     "parent": "CABIN",
+     "materials": {
+      "webbing_red": {
+       "triangles": 204
+      }
+     }
+    },
+    "door_pull_strap_r": {
+     "parent": "CABIN",
+     "materials": {
+      "webbing_red": {
+       "triangles": 200
+      }
+     }
+    },
+    "door_handle_l": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 1094
+      }
+     }
+    },
+    "door_handle_r": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 1090
+      }
+     }
+    },
+    "door_armrest_l": {
+     "parent": "CABIN",
+     "materials": {
+      "dash_grain": {
+       "triangles": 1728
+      }
+     }
+    },
+    "door_armrest_r": {
+     "parent": "CABIN",
+     "materials": {
+      "dash_grain": {
+       "triangles": 1792
+      }
+     }
+    },
+    "door_mirror_switch_l": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 178
+      }
+     }
+    }
+   }
+  },
+  "console": {
+   "group": "cabin",
+   "triangles": 6906,
+   "from": 59132,
+   "mm95": 0.87,
+   "mm99": 1.5,
+   "nodes": {
+    "console": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 1174
+      }
+     }
+    },
+    "console_lever": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 86
+      },
+      "chrome": {
+       "triangles": 146
+      }
+     }
+    },
+    "console_buttons": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 304
+      },
+      "dial_white": {
+       "triangles": 46
+      }
+     }
+    },
+    "console_shifter_well": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 356
+      },
+      "recess_black": {
+       "triangles": 42
+      },
+      "stipple": {
+       "triangles": 406
+      }
+     }
+    },
+    "console_rocker": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 136
+      },
+      "dial_white": {
+       "triangles": 16
+      }
+     }
+    },
+    "console_switch_pod": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 610
+      },
+      "recess_black": {
+       "triangles": 170
+      },
+      "smooth_black": {
+       "triangles": 640
+      },
+      "dial_white": {
+       "triangles": 88
+      },
+      "dial_orange": {
+       "triangles": 100
+      },
+      "decal_yellow": {
+       "triangles": 126
+      }
+     }
+    },
+    "console_socket": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 170
+      },
+      "steel": {
+       "triangles": 150
+      },
+      "recess_black": {
+       "triangles": 338
+      },
+      "smooth_black": {
+       "triangles": 172
+      }
+     }
+    },
+    "console_handbrake": {
+     "parent": "CABIN",
+     "materials": {
+      "chrome": {
+       "triangles": 86
+      },
+      "leather": {
+       "triangles": 1104
+      },
+      "smooth_black": {
+       "triangles": 352
+      },
+      "stitch": {
+       "triangles": 88
+      }
+     }
+    }
+   }
+  },
+  "shifter": {
+   "group": "cabin",
+   "triangles": 4736,
+   "from": 18645,
+   "mm95": 0.89,
+   "mm99": 1.16,
+   "nodes": {
+    "shifter_knob": {
+     "parent": "SHIFT_HR",
+     "materials": {
+      "anodised_red": {
+       "triangles": 560
+      }
+     }
+    },
+    "shifter_rod": {
+     "parent": "SHIFT_HR",
+     "materials": {
+      "smooth_black": {
+       "triangles": 176
+      },
+      "steel": {
+       "triangles": 164
+      }
+     }
+    },
+    "shifter_frame": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 1914
+      },
+      "steel": {
+       "triangles": 614
+      },
+      "dial_white": {
+       "triangles": 152
+      }
+     }
+    },
+    "shifter_springs": {
+     "parent": "CABIN",
+     "materials": {
+      "copper": {
+       "triangles": 644
+      },
+      "steel": {
+       "triangles": 512
+      }
+     }
+    }
+   }
+  },
+  "pedals": {
+   "group": "cabin",
+   "triangles": 6424,
+   "from": 35219,
+   "mm95": 0.73,
+   "mm99": 1.08,
+   "nodes": {
+    "pedal_brake": {
+     "parent": "CABIN",
+     "materials": {
+      "steel": {
+       "triangles": 370
+      },
+      "rubber": {
+       "triangles": 328
+      },
+      "smooth_black": {
+       "triangles": 248
+      }
+     }
+    },
+    "pedal_clutch": {
+     "parent": "CABIN",
+     "materials": {
+      "steel": {
+       "triangles": 358
+      },
+      "rubber": {
+       "triangles": 324
+      },
+      "smooth_black": {
+       "triangles": 260
+      }
+     }
+    },
+    "pedal_gas": {
+     "parent": "CABIN",
+     "materials": {
+      "steel": {
+       "triangles": 420
+      },
+      "rubber": {
+       "triangles": 402
+      },
+      "smooth_black": {
+       "triangles": 484
+      },
+      "black_plastic": {
+       "triangles": 770
+      }
+     }
+    },
+    "pedal_rest": {
+     "parent": "CABIN",
+     "materials": {
+      "steel": {
+       "triangles": 408
+      },
+      "rubber": {
+       "triangles": 380
+      },
+      "black_plastic": {
+       "triangles": 304
+      }
+     }
+    },
+    "floor_mat": {
+     "parent": "CABIN",
+     "materials": {
+      "floor_mat": {
+       "triangles": 152,
+       "uv": true
+      },
+      "floor_mat_edge": {
+       "triangles": 1216
+      }
+     }
+    }
+   }
+  },
+  "mirror_inside": {
+   "group": "cabin",
+   "triangles": 1456,
+   "from": 4561,
+   "mm95": 0.86,
+   "mm99": 1.35,
+   "nodes": {
+    "mirror_inside": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 792
+      }
+     }
+    },
+    "mirror_inside_glass": {
+     "parent": "MIRROR_C",
+     "materials": {
+      "chrome": {
+       "triangles": 46
+      }
+     }
+    },
+    "mirror_inside_foot": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 360
+      },
+      "black_plastic": {
+       "triangles": 258
+      }
+     }
+    }
+   }
+  },
+  "roof_console": {
+   "group": "cabin",
+   "triangles": 8697,
+   "from": 101641,
+   "mm95": 0.76,
+   "mm99": 1.04,
+   "nodes": {
+    "roof_front": {
+     "parent": "CABIN",
+     "materials": {
+      "headliner": {
+       "triangles": 1031
+      }
+     }
+    },
+    "visor_l": {
+     "parent": "CABIN",
+     "materials": {
+      "pillar_cloth": {
+       "triangles": 858
+      }
+     }
+    },
+    "visor_clips": {
+     "parent": "CABIN",
+     "materials": {
+      "recess_black": {
+       "triangles": 310
+      },
+      "smooth_black": {
+       "triangles": 972
+      }
+     }
+    },
+    "visor_r": {
+     "parent": "CABIN",
+     "materials": {
+      "pillar_cloth": {
+       "triangles": 786
+      }
+     }
+    },
+    "roof_console": {
+     "parent": "CABIN",
+     "materials": {
+      "pillar_cloth": {
+       "triangles": 976
+      },
+      "smooth_black": {
+       "triangles": 1248
+      }
+     }
+    },
+    "roof_joints": {
+     "parent": "CABIN",
+     "materials": {
+      "recess_black": {
+       "triangles": 94
+      }
+     }
+    },
+    "roof_lamps": {
+     "parent": "CABIN",
+     "materials": {
+      "satin_silver": {
+       "triangles": 854
+      },
+      "dial_white": {
+       "triangles": 112
+      }
+     }
+    },
+    "roof_lamps_clear": {
+     "parent": "CABIN",
+     "materials": {
+      "lamp_clear": {
+       "triangles": 152
+      }
+     }
+    },
+    "roof_switches": {
+     "parent": "CABIN",
+     "materials": {
+      "smooth_black": {
+       "triangles": 180
+      },
+      "chrome": {
+       "triangles": 394
+      },
+      "paint_black": {
+       "triangles": 648
+      }
+     }
+    },
+    "roof_console_back": {
+     "parent": "CABIN",
+     "materials": {
+      "interior": {
+       "triangles": 82
+      }
+     }
+    }
+   }
+  },
+  "seat_l": {
+   "group": "seats",
+   "triangles": 17292,
+   "from": 295963,
+   "mm95": 1.91,
+   "mm99": 2.68,
+   "nodes": {
+    "seat_cover": {
+     "parent": "CABIN",
+     "materials": {
+      "leatherette": {
+       "triangles": 7672
+      }
+     }
+    },
+    "seat_shell": {
+     "parent": "CABIN",
+     "materials": {
+      "shell": {
+       "triangles": 2812
+      }
+     }
+    },
+    "seat_pads": {
+     "parent": "CABIN",
+     "materials": {
+      "suede": {
+       "triangles": 3342,
+       "uv": true
+      }
+     }
+    },
+    "seat_belt_guides": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 445
+      }
+     }
+    },
+    "seat_logo": {
+     "parent": "CABIN",
+     "materials": {
+      "seat_logo": {
+       "triangles": 2332
+      }
+     }
+    },
+    "seat_mounts": {
+     "parent": "CABIN",
+     "materials": {
+      "bracket": {
+       "triangles": 562
+      }
+     }
+    },
+    "seat_bolts": {
+     "parent": "CABIN",
+     "materials": {
+      "steel": {
+       "triangles": 109
+      }
+     }
+    },
+    "seat_bolt_sockets": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 18
+      }
+     }
+    }
+   }
+  },
+  "seat_r": {
+   "group": "seats",
+   "triangles": 17336,
+   "from": 295963,
+   "mm95": 1.96,
+   "mm99": 2.84,
+   "nodes": {
+    "seat_cover": {
+     "parent": "CABIN",
+     "materials": {
+      "leatherette": {
+       "triangles": 7685
+      }
+     }
+    },
+    "seat_shell": {
+     "parent": "CABIN",
+     "materials": {
+      "shell": {
+       "triangles": 2829
+      }
+     }
+    },
+    "seat_pads": {
+     "parent": "CABIN",
+     "materials": {
+      "suede": {
+       "triangles": 3332,
+       "uv": true
+      }
+     }
+    },
+    "seat_belt_guides": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 439
+      }
+     }
+    },
+    "seat_logo": {
+     "parent": "CABIN",
+     "materials": {
+      "seat_logo": {
+       "triangles": 2348
+      }
+     }
+    },
+    "seat_mounts": {
+     "parent": "CABIN",
+     "materials": {
+      "bracket": {
+       "triangles": 555
+      }
+     }
+    },
+    "seat_bolts": {
+     "parent": "CABIN",
+     "materials": {
+      "steel": {
+       "triangles": 128
+      }
+     }
+    },
+    "seat_bolt_sockets": {
+     "parent": "CABIN",
+     "materials": {
+      "black_plastic": {
+       "triangles": 20
+      }
+     }
+    }
+   }
+  },
+  "harness_l": {
+   "group": "seats",
+   "triangles": 17472,
+   "from": 162033,
+   "mm95": 1.15,
+   "mm99": 1.87,
+   "nodes": {
+    "harness_buckle": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "steel": {
+       "triangles": 207
+      }
+     }
+    },
+    "harness_buckle_rim": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "chrome": {
+       "triangles": 186
+      }
+     }
+    },
+    "harness_labels": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "label_yellow": {
+       "triangles": 2692
+      },
+      "label_black": {
+       "triangles": 1741
+      },
+      "label_white": {
+       "triangles": 2988
+      }
+     }
+    },
+    "harness_metal": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "chrome": {
+       "triangles": 1700
+      }
+     }
+    },
+    "harness_straps": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "webbing": {
+       "triangles": 3476,
+       "uv": true
+      }
+     }
+    },
+    "harness_stitching": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "webbing_thread": {
+       "triangles": 4482
+      }
+     }
+    }
+   }
+  },
+  "harness_r": {
+   "group": "seats",
+   "triangles": 18909,
+   "from": 178883,
+   "mm95": 1.04,
+   "mm99": 1.78,
+   "nodes": {
+    "harness_buckle": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "steel": {
+       "triangles": 211
+      }
+     }
+    },
+    "harness_buckle_rim": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "chrome": {
+       "triangles": 194
+      }
+     }
+    },
+    "harness_labels": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "label_yellow": {
+       "triangles": 2702
+      },
+      "label_black": {
+       "triangles": 1756
+      },
+      "label_white": {
+       "triangles": 2994
+      }
+     }
+    },
+    "harness_metal": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "chrome": {
+       "triangles": 1751
+      }
+     }
+    },
+    "harness_straps": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "webbing": {
+       "triangles": 4731,
+       "uv": true
+      }
+     }
+    },
+    "harness_stitching": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "webbing_thread": {
+       "triangles": 4476
+      }
+     }
+    },
+    "harness_ties": {
+     "parent": "CINTURE_ON",
+     "materials": {
+      "black_plastic": {
+       "triangles": 94
+      }
+     }
+    }
+   }
+  },
+  "cage": {
+   "group": "seats",
+   "triangles": 5859,
+   "from": 83180,
+   "mm95": 2.23,
+   "mm99": 2.94,
+   "nodes": {
+    "cage": {
+     "parent": "CABIN",
+     "materials": {
+      "powder_black": {
+       "triangles": 3872
+      },
+      "zinc": {
+       "triangles": 1343
+      },
+      "black_plastic": {
+       "triangles": 644
+      }
+     }
+    }
+   }
+  },
+  "interior_trim": {
+   "group": "lining",
+   "triangles": 5031,
+   "from": 188378,
+   "mm95": 2,
+   "mm99": 2.77,
+   "nodes": {
+    "interior_trim": {
+     "parent": "CABIN",
+     "materials": {
+      "headliner": {
+       "triangles": 1746
+      },
+      "smooth_black": {
+       "triangles": 312
+      },
+      "rubber": {
+       "triangles": 1742
+      }
+     }
+    },
+    "interior_trim_lamp": {
+     "parent": "CABIN",
+     "materials": {
+      "lamp": {
+       "triangles": 57
+      }
+     }
+    },
+    "interior_trim_back": {
+     "parent": "CABIN",
+     "materials": {
+      "interior": {
+       "triangles": 1174
+      }
+     }
+    }
+   }
+  },
+  "rear_floor": {
+   "group": "lining",
+   "triangles": 22869,
+   "from": 590092,
+   "mm95": 1.56,
+   "mm99": 2.4,
+   "nodes": {
+    "rear_floor": {
+     "parent": "CABIN",
+     "materials": {
+      "inner_paint": {
+       "triangles": 8005
+      },
+      "zinc": {
+       "triangles": 764
+      },
+      "headliner": {
+       "triangles": 46
+      },
+      "interior": {
+       "triangles": 341
+      },
+      "rubber": {
+       "triangles": 2720
+      },
+      "carpet": {
+       "triangles": 234
+      },
+      "paint_black": {
+       "triangles": 351
+      },
+      "felt_grey": {
+       "triangles": 1214
+      },
+      "black_plastic": {
+       "triangles": 2514
+      },
+      "plug_amber": {
+       "triangles": 164
+      },
+      "hose_black": {
+       "triangles": 86
+      },
+      "plug_red": {
+       "triangles": 600
+      },
+      "inner_paint_sealer": {
+       "triangles": 551
+      },
+      "smooth_black": {
+       "triangles": 366
+      },
+      "pump_green": {
+       "triangles": 10
+      },
+      "decal_red": {
+       "triangles": 840
+      },
+      "decal_white": {
+       "triangles": 195
+      }
+     }
+    },
+    "rear_floor_back": {
+     "parent": "CABIN",
+     "materials": {
+      "interior": {
+       "triangles": 3868
+      }
+     }
+    }
+   }
+  }
+ },
+ "added": {
+  "floor": {
+   "group": "liners",
+   "triangles": 112,
+   "why": "The source has no closed floor and an open gap behind each door.",
+   "nodes": {
+    "floor": {
+     "parent": "TRIM",
+     "materials": {
+      "interior": {
+       "triangles": 88
+      }
+     }
+    },
+    "door_gap_l": {
+     "parent": "TRIM",
+     "materials": {
+      "interior": {
+       "triangles": 12
+      }
+     }
+    },
+    "door_gap_r": {
+     "parent": "TRIM",
+     "materials": {
+      "interior": {
+       "triangles": 12
+      }
+     }
+    }
+   }
+  }
+ },
+ "skip": {
+  "tyre_fl": "The raised letters and the pressed contact patch do not suit the game. tools/tyre.mjs builds a round tyre from the same profile.",
+  "tyre_fr": "The raised letters and the pressed contact patch do not suit the game. tools/tyre.mjs builds a round tyre from the same profile.",
+  "tyre_rl": "The raised letters and the pressed contact patch do not suit the game. tools/tyre.mjs builds a round tyre from the same profile.",
+  "tyre_rr": "The raised letters and the pressed contact patch do not suit the game. tools/tyre.mjs builds a round tyre from the same profile."
+ },
+ "dropped": {
+  "harness_l": "Small print under 10 mm on the belt labels, and the white ground hidden under the yellow Sabelt patches.",
+  "harness_r": "As harness_l."
+ },
+ "pictured": "Only pieces with uv: true have texture coordinates."
+}

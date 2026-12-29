@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Our own badge: the plate of the car, drawn as plain paths so that no font is needed. -->
+  <circle cx="64" cy="64" r="62" fill="#14161a"/>
+  <circle cx="64" cy="64" r="57" fill="none" stroke="#f1efe6" stroke-width="3"/>
+  <path d="M22 88 L106 70" stroke="#d3262f" stroke-width="7" fill="none"/>
+  <g fill="none" stroke="#f1efe6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A S -->
+    <path d="M34 64 L46 32 L58 64 M39 53 H53"/>
+    <path d="M94 36 C88 30 72 30 72 40 C72 50 94 46 94 56 C94 66 76 66 70 60"/>
+  </g>
+  <g fill="none" stroke="#f1efe6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 3 3 -->
+    <path d="M47 92 H60 L53 99 C64 99 63 112 53 112 C50 112 48 111 46 109"/>
+    <path d="M70 92 H83 L76 99 C87 99 86 112 76 112 C73 112 71 111 69 109"/>
+  </g>
+</svg>

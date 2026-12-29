@@ -1,0 +1,48 @@
+{
+  "about": "How the car builder places mesh/tyre.glb. Made by tools/tyre.mjs, which exports placeTyre(points, corner) with exactly this rule.",
+  "mesh": "One node, tyre. Metres, centred on the origin, axle along X, outside face toward +X. Camber free.",
+  "material": "EXT_Tyre",
+  "shader": "ksTyres",
+  "textures": {
+    "txDiffuse": [
+      "tyre.dds",
+      0
+    ],
+    "txNormal": [
+      "tyre_nm.dds",
+      1
+    ],
+    "txDirty": [
+      "tyre_dirty.dds",
+      2
+    ],
+    "txBlur": [
+      "tyre_blur.dds",
+      3
+    ],
+    "txNormalBlur": [
+      "tyre_nm_blur.dds",
+      4
+    ]
+  },
+  "alpha": {
+    "tyre, tyre_blur": "strength of highlights",
+    "tyre_dirty": "how much dirt covers the rubber"
+  },
+  "normalMap": "red leans toward -u, green leans up in the picture. Made for tangent = -dP/du (the project rule) and the shader rule normal = red x T + green x cross(T, N) + blue x N. Not seen in the game yet. If raised letters look pressed in, turn RED or GREEN in tools/tyre.mjs.",
+  "wrap": "u runs to 4 on the tread, so the pictures must repeat in u.",
+  "rule": [
+    "Turn about X by roll degrees: y2 = y cos + z sin, z2 = z cos - y sin.",
+    "Right side only (fr, rr): half a turn about the vertical, x = -x and z = -z together. Never negate x alone: that mirrors the words.",
+    "Do the same to the normals. Work out tangents afterwards from the turned points.",
+    "Triangle order and UVs stay as they are on all four corners.",
+    "The result is centred on the wheel node, which itself keeps identity rotation."
+  ],
+  "roll": {
+    "fl": 0,
+    "fr": -64,
+    "rl": 14,
+    "rr": 95
+  },
+  "check": "Seen from outside on both sides of the car, NANKANG and OUTSIDE read normally. The narrow groove is on the outer half of the tread, the two wide grooves on the inner half."
+}

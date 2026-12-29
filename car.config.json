@@ -1,0 +1,983 @@
+{
+ "about": ["Every leaf is [value, mark]. M measured, O owner, S:<source> named source (docs/SOURCES.md), E estimated, P a choice of this project, C calculated by tools/data.mjs from geometry. Values that start with @ are calculated.", "P"],
+ "car": {
+  "id": ["asus_mini_jcw_r56", "P"]
+ },
+ "options": {
+  "power": ["wmi", "P"],
+  "csp_headlight": [true, "P"]
+ },
+ "geometry": {
+  "wheelbase": [2.492, "M"],
+  "track_front": [1.496, "E"],
+  "track_rear": [1.484, "E"],
+  "hub_height_front": [0.3005, "E"],
+  "hub_height_rear": [0.303, "E"],
+  "tyre_radius": [0.31, "M"],
+  "floor_clearance": [0.1, "E"],
+  "shadow_half_width": [0.95, "E"],
+  "shadow_half_length": [2.1, "E"]
+ },
+ "sim": {
+  "air_density": [1.214, "S:RAC"],
+  "cda": [0.73, "E"],
+  "drive_slip": [0.015, "E"],
+  "rotating_base": [4.9, "E"],
+  "rotating_gear": [0.14, "E"],
+  "motion_ratio_front": [0.95, "E"],
+  "fuel_kg_per_litre": [0.74, "S:RAC"],
+  "strut_extra_mass_share": [0.2, "S:RAC"],
+  "strut_hub_body_share": [0.8, "S:RAC"]
+ },
+ "power_curves": {
+  "log": [[[0, 0], [1000, 89], [1500, 96], [2000, 105], [2500, 111], [3000, 113], [3500, 115], [4000, 118], [4500, 119], [5000, 116], [5500, 110], [6000, 104], [6500, 100], [7000, 89], [7500, 68]], "E"],
+    "wmi": [[[0, 0], [1000, 126.4], [1500, 136.1], [2000, 150], [2500, 161.8], [2750, 160.7], [3000, 161.8], [3250, 161.8], [3500, 161.8], [3625, 161.8], [3750, 162.4], [4000, 163.8], [4125, 164.5], [4250, 165], [4500, 166.1], [4625, 163.9], [4750, 161.8], [5000, 157.5], [5125, 154.2], [5250, 150.7], [5500, 144.4], [5750, 138.5], [6000, 133.2], [6125, 130], [6250, 126.8], [6500, 120.5], [6625, 116.9], [6750, 113.9], [7000, 107.8], [7500, 81.4]], "O"]
+ },
+ "luts": {
+  "throttle.lut": [[[0, 0], [100, 100]], "P"],
+  "crs_temp.lut": [[[0, 0.84], [20, 0.9], [40, 0.95], [60, 0.985], [75, 1], [95, 1], [110, 0.975], [125, 0.93], [150, 0.83]], "E"],
+  "crs_wear.lut": [[[0, 99], [25, 100], [150, 99], [300, 96], [400, 90], [500, 80]], "E"],
+  "body_cl.lut": [[[0, 0]], "P"],
+  "body_cd.lut": [[[0, 0.361]], "E"],
+  "front_cl.lut": [[[0, -0.12]], "E"],
+  "front_cd.lut": [[[0, 0]], "P"],
+  "rear_cl.lut": [[[0, -0.03]], "E"],
+  "rear_cd.lut": [[[0, 0]], "P"]
+ },
+ "files": {
+  "car.ini": {
+   "HEADER": {
+    "VERSION": [2, "P"]
+   },
+   "INFO": {
+    "SCREEN_NAME": ["MINI JCW R56 ASUS", "P"],
+    "SHORT_NAME": ["JCW ASUS", "P"]
+   },
+   "BASIC": {
+    "GRAPHICS_OFFSET": ["@graphics_offset", "C"],
+    "GRAPHICS_PITCH_ROTATION": [0, "P"],
+    "TOTALMASS": [1251, "E"],
+    "INERTIA": ["1.60, 1.30, 3.60", "E"]
+   },
+   "GRAPHICS": {
+    "DRIVEREYES": ["0.33, 1.13, -0.20", "E"],
+    "ON_BOARD_PITCH_ANGLE": [-2, "E"],
+    "ONBOARD_EXPOSURE": [30, "E"],
+    "OUTBOARD_EXPOSURE": [30, "E"],
+    "MIRROR_POSITION": ["0, 1.20, 0.35", "E"],
+    "VIRTUAL_MIRROR_ENABLED": [1, "P"],
+    "SHAKE_MUL": [1, "P"],
+    "USE_ANIMATED_SUSPENSIONS": [0, "P"],
+    "FUEL_LIGHT_MIN_LITERS": [6, "E"],
+    "BUMPER_CAMERA_POS": ["@body:0, 0.50, 2.05", "E"],
+    "BUMPER_CAMERA_PITCH": [0, "P"],
+    "BONNET_CAMERA_POS": ["@body:0, 1.10, 0.92", "E"],
+    "BONNET_CAMERA_PITCH": [0, "P"],
+    "CHASE_CAMERA_PITCH": [0, "P"]
+   },
+   "CONTROLS": {
+    "FFMULT": [2, "E"],
+    "STEER_ASSIST": [1, "P"],
+    "STEER_LOCK": [432, "S:BMW-CA"],
+    "__comment": "The steering rods sit behind the axle, so the ratio is negative: with a positive one the car would steer the wrong way.",
+    "STEER_RATIO": [-14.1, "S:BMW-CM"],
+    "LINEAR_STEER_ROD_RATIO": [0.0023, "E"]
+   },
+   "FUEL": {
+    "CONSUMPTION": [0.0018, "E"],
+    "FUEL": [30, "E"],
+    "MAX_FUEL": [50, "S:BMW-CA"]
+   },
+   "FUEL_EXT": {
+    "KG_PER_LITER": [0.74, "S:RAC"]
+   },
+   "FUELTANK": {
+    "POSITION": ["0, -0.20, -1.10", "E"]
+   },
+   "RIDE": {
+    "PICKUP_FRONT_HEIGHT": ["@pickup", "C"],
+    "PICKUP_REAR_HEIGHT": ["@pickup", "C"]
+   },
+   "RULES": {
+    "MIN_HEIGHT": [0.05, "E"]
+   },
+   "PIT_STOP": {
+    "TYRE_CHANGE_TIME_SEC": [10, "E"],
+    "FUEL_LITER_TIME_SEC": [0.6, "E"],
+    "BODY_REPAIR_TIME_SEC": [20, "E"],
+    "ENGINE_REPAIR_TIME_SEC": [2, "E"],
+    "SUSP_REPAIR_TIME_SEC": [30, "E"]
+   }
+  },
+  "engine.ini": {
+   "HEADER": {
+    "VERSION": [1, "S:RAC"],
+    "POWER_CURVE": ["power.lut", "P"],
+    "COAST_CURVE": ["FROM_COAST_REF", "S:RAC"]
+   },
+   "ENGINE_DATA": {
+    "ALTITUDE_SENSITIVITY": [0.1, "E"],
+    "MINIMUM": [850, "M"],
+    "INERTIA": [0.12, "E"],
+    "LIMITER": [7000, "E"],
+    "LIMITER_HZ": [30, "E"],
+    "DEFAULT_TURBO_ADJUSTMENT": [1, "P"]
+   },
+   "COAST_REF": {
+    "RPM": [6500, "E"],
+    "TORQUE": [110, "E"],
+    "NON_LINEARITY": [0, "E"]
+   },
+   "TURBO_0": {
+    "LAG_DN": [0.98, "E"],
+    "LAG_UP": [0.985, "E"],
+    "MAX_BOOST": [1.42, "M"],
+    "WASTEGATE": [1.45, "O"],
+    "DISPLAY_MAX_BOOST": [1.5, "P"],
+    "REFERENCE_RPM": [2800, "E"],
+    "GAMMA": [2.5, "E"],
+    "COCKPIT_ADJUSTABLE": [0, "P"]
+   },
+   "BOV": {
+    "PRESSURE_THRESHOLD": [0.2, "E"]
+   },
+   "DAMAGE": {
+    "TURBO_BOOST_THRESHOLD": [1.7, "E"],
+    "TURBO_DAMAGE_K": [5, "E"],
+    "RPM_THRESHOLD": [7400, "E"],
+    "RPM_DAMAGE_K": [1, "E"]
+   }
+  },
+  "ctrl_turbo0.ini": {
+   "CONTROLLER_0": {
+    "INPUT": ["RPMS", "P"],
+    "COMBINATOR": ["ADD", "P"],
+    "LUT": ["(|0=1.42|3625=1.42|4125=1.38|4625=1.35|5125=1.32|6125=1.29|6625=1.27|7000=1.22|7500=1.18|)", "M"],
+    "CONST_VALUE": [0, "P"],
+    "FILTER": [0, "P"],
+    "UP_LIMIT": [1.5, "P"],
+    "DOWN_LIMIT": [0, "P"]
+   }
+  },
+  "drivetrain.ini": {
+   "HEADER": {
+    "VERSION": [3, "S:RAC"]
+   },
+   "TRACTION": {
+    "TYPE": ["FWD", "S:BMW-CM"]
+   },
+   "GEARS": {
+    "COUNT": [6, "S:BMW-CM"],
+    "GEAR_R": [-3.231, "S:BMW-CM"],
+    "GEAR_1": [3.308, "S:BMW-CM"],
+    "GEAR_2": [2.13, "S:BMW-CM"],
+    "GEAR_3": [1.483, "S:BMW-CM"],
+    "GEAR_4": [1.139, "S:BMW-CM"],
+    "GEAR_5": [0.949, "S:BMW-CM"],
+    "GEAR_6": [0.816, "S:BMW-CM"],
+    "FINAL": [3.706, "S:BMW-GP"]
+   },
+   "DIFFERENTIAL": {
+    "POWER": [0.4, "E"],
+    "COAST": [0.3, "E"],
+    "PRELOAD": [10, "E"]
+   },
+   "GEARBOX": {
+    "CHANGE_UP_TIME": [250, "M"],
+    "CHANGE_DN_TIME": [300, "E"],
+    "AUTO_CUTOFF_TIME": [0, "P"],
+    "SUPPORTS_SHIFTER": [1, "O"],
+    "VALID_SHIFT_RPM_WINDOW": [800, "E"],
+    "CONTROLS_WINDOW_GAIN": [0.4, "E"],
+    "INERTIA": [0.02, "E"]
+   },
+   "CLUTCH": {
+    "MAX_TORQUE": [550, "E"]
+   },
+   "AUTOCLUTCH": {
+    "UPSHIFT_PROFILE": ["NONE", "P"],
+    "DOWNSHIFT_PROFILE": ["DOWNSHIFT_PROFILE", "P"],
+    "USE_ON_CHANGES": [0, "P"],
+    "MIN_RPM": [1600, "E"],
+    "MAX_RPM": [2800, "E"],
+    "FORCED_ON": [0, "P"]
+   },
+   "DOWNSHIFT_PROFILE": {
+    "POINT_0": [10, "E"],
+    "POINT_1": [250, "E"],
+    "POINT_2": [350, "E"]
+   },
+   "AUTOBLIP": {
+    "ELECTRONIC": [0, "P"],
+    "POINT_0": [20, "E"],
+    "POINT_1": [200, "E"],
+    "POINT_2": [260, "E"],
+    "LEVEL": [0.7, "E"]
+   },
+   "AUTO_SHIFTER": {
+    "UP": [6500, "E"],
+    "DOWN": [4500, "E"],
+    "SLIP_THRESHOLD": [0.95, "E"],
+    "GAS_CUTOFF_TIME": [0.28, "E"]
+   },
+   "DOWNSHIFT_PROTECTION": {
+    "ACTIVE": [1, "P"],
+    "DEBUG": [0, "P"],
+    "OVERREV": [200, "E"],
+    "LOCK_N": [1, "E"]
+   },
+   "DAMAGE": {
+    "RPM_WINDOW_K": [300, "E"]
+   }
+  },
+  "suspensions.ini": {
+   "HEADER": {
+    "VERSION": [2, "S:RAC"]
+   },
+   "BASIC": {
+    "WHEELBASE": ["@wheelbase", "C"],
+    "CG_LOCATION": [0.635, "E"]
+   },
+   "ARB": {
+    "FRONT": [35000, "E"],
+    "REAR": [20000, "E"]
+   },
+   "FRONT": {
+    "__comment": "STRUT: the game applies DAMP_BUMP while the strut EXTENDS and DAMP_REBOUND while it compresses, so these look swapped on purpose.",
+    "TYPE": ["STRUT", "S:BMW-CM"],
+    "BASEY": [-0.195, "E"],
+    "RIM_OFFSET": [0, "P"],
+    "TRACK": ["@track_front", "C"],
+    "HUB_MASS": [42, "E"],
+    "STRUT_CAR": ["0.197, 0.52, -0.064", "E"],
+    "STRUT_TYRE": ["0.110, 0.10, -0.020", "E"],
+    "WBCAR_BOTTOM_FRONT": ["0.40, -0.13, 0.03", "E"],
+    "WBCAR_BOTTOM_REAR": ["0.38, -0.13, -0.28", "E"],
+    "WBTYRE_BOTTOM": ["0.045, -0.14, 0.000", "E"],
+    "WBCAR_STEER": ["0.40, -0.05, -0.13", "E"],
+    "WBTYRE_STEER": ["0.09, -0.05, -0.13", "E"],
+    "TOE_OUT": [0, "O"],
+    "STATIC_CAMBER": [-3.1, "O"],
+    "SPRING_RATE": [90000, "O"],
+    "PROGRESSIVE_SPRING_RATE": [0, "P"],
+    "ROD_LENGTH": [0.039, "E"],
+    "BUMP_STOP_RATE": [500000, "S:RAC"],
+    "BUMPSTOP_UP": [0.055, "E"],
+    "BUMPSTOP_DN": [0.07, "E"],
+    "PACKER_RANGE": [0, "P"],
+    "DAMP_BUMP": [8000, "E"],
+    "DAMP_REBOUND": [5500, "E"],
+    "DAMP_FAST_BUMP": [5000, "E"],
+    "DAMP_FAST_REBOUND": [3400, "E"],
+    "DAMP_FAST_BUMPTHRESHOLD": [0.1, "E"],
+    "DAMP_FAST_REBOUNDTHRESHOLD": [0.1, "E"]
+   },
+   "REAR": {
+    "__comment": "DWB stands in for the multilink. Spring and damper rates are at the wheel.",
+    "TYPE": ["DWB", "P"],
+    "BASEY": [-0.195, "E"],
+    "RIM_OFFSET": [0, "P"],
+    "TRACK": ["@track_rear", "C"],
+    "HUB_MASS": [34, "E"],
+    "WBCAR_TOP_FRONT": ["0.36, 0.13, 0.10", "E"],
+    "WBCAR_TOP_REAR": ["0.36, 0.13, -0.08", "E"],
+    "WBCAR_BOTTOM_FRONT": ["0.42, -0.11, 0.30", "E"],
+    "WBCAR_BOTTOM_REAR": ["0.42, -0.11, -0.04", "E"],
+    "WBTYRE_TOP": ["0.07, 0.12, 0.00", "E"],
+    "WBTYRE_BOTTOM": ["0.06, -0.12, 0.00", "E"],
+    "WBCAR_STEER": ["0.40, -0.04, -0.14", "E"],
+    "WBTYRE_STEER": ["0.07, -0.05, -0.14", "E"],
+    "TOE_OUT": [0, "O"],
+    "STATIC_CAMBER": [-2.2, "O"],
+    "SPRING_RATE": [58000, "E"],
+    "PROGRESSIVE_SPRING_RATE": [0, "P"],
+    "ROD_LENGTH": [0.036, "E"],
+    "BUMP_STOP_RATE": [60000, "E"],
+    "BUMPSTOP_UP": [0.06, "E"],
+    "BUMPSTOP_DN": [0.08, "E"],
+    "PACKER_RANGE": [0, "P"],
+    "DAMP_BUMP": [3400, "E"],
+    "DAMP_REBOUND": [4800, "E"],
+    "DAMP_FAST_BUMP": [2200, "E"],
+    "DAMP_FAST_REBOUND": [3200, "E"],
+    "DAMP_FAST_BUMPTHRESHOLD": [0.1, "E"],
+    "DAMP_FAST_REBOUNDTHRESHOLD": [0.1, "E"]
+   },
+   "GRAPHICS_OFFSETS": {
+    "WHEEL_LF": [0, "P"],
+    "WHEEL_RF": [0, "P"],
+    "WHEEL_LR": [0, "P"],
+    "WHEEL_RR": [0, "P"],
+    "SUSP_LF": [0, "P"],
+    "SUSP_RF": [0, "P"],
+    "SUSP_LR": [0, "P"],
+    "SUSP_RR": [0, "P"]
+   },
+   "DAMAGE": {
+    "MIN_VELOCITY": [40, "S:RAC"],
+    "GAIN": [0.0004, "S:RAC"],
+    "MAX_DAMAGE": [0.05, "S:RAC"],
+    "DEBUG_LOG": [0, "P"]
+   }
+  },
+  "tyres.ini": {
+   "HEADER": {
+    "VERSION": [10, "S:RAC"]
+   },
+   "COMPOUND_DEFAULT": {
+    "INDEX": [0, "P"]
+   },
+   "VIRTUALKM": {
+    "USE_LOAD": [1, "S:RAC"]
+   },
+   "ADDITIONAL1": {
+    "BLANKETS_TEMP": [70, "E"],
+    "PRESSURE_TEMPERATURE_GAIN": [0.13, "E"],
+    "CAMBER_TEMP_SPREAD_K": [1.4, "E"]
+   },
+   "EXPLOSION": {
+    "TEMPERATURE": [350, "E"]
+   },
+   "FRONT": {
+    "NAME": ["Nankang CR-S", "O"],
+    "SHORT_NAME": ["CRS", "P"],
+    "TYPE_HINT": ["SEMISLICK", "P"],
+    "WIDTH": [0.215, "O"],
+    "RADIUS": ["@tyre_radius", "C"],
+    "RIM_RADIUS": [0.236, "M"],
+    "FLEX": [0, "S:RAC"],
+    "XMU": [0, "S:RAC"],
+    "ANGULAR_INERTIA": [1.3, "E"],
+    "RATE": [265000, "E"],
+    "DAMP": [500, "E"],
+    "FZ0": [3000, "E"],
+    "DX_REF": [1.36, "E"],
+    "DY_REF": [1.34, "E"],
+    "LS_EXPX": [0.88, "E"],
+    "LS_EXPY": [0.85, "E"],
+    "FRICTION_LIMIT_ANGLE": [7, "E"],
+    "FLEX_GAIN": [0.06, "E"],
+    "FALLOFF_LEVEL": [0.86, "E"],
+    "FALLOFF_SPEED": [2.5, "E"],
+    "CX_MULT": [1, "E"],
+    "RADIUS_ANGULAR_K": [0, "P"],
+    "BRAKE_DX_MOD": [0.02, "E"],
+    "COMBINED_FACTOR": [2, "E"],
+    "SPEED_SENSITIVITY": [0.003, "E"],
+    "RELAXATION_LENGTH": [0.1, "E"],
+    "CAMBER_GAIN": [0.12, "E"],
+    "DCAMBER_0": [1.35, "E"],
+    "DCAMBER_1": [-13, "E"],
+    "ROLLING_RESISTANCE_0": [13.5, "E"],
+    "ROLLING_RESISTANCE_1": [0.0009, "E"],
+    "ROLLING_RESISTANCE_SLIP": [4000, "E"],
+    "PRESSURE_STATIC": [26, "E"],
+    "PRESSURE_IDEAL": [32, "E"],
+    "PRESSURE_SPRING_GAIN": [8000, "E"],
+    "PRESSURE_FLEX_GAIN": [0.4, "E"],
+    "PRESSURE_RR_GAIN": [0.5, "E"],
+    "PRESSURE_D_GAIN": [0.005, "E"],
+    "WEAR_CURVE": ["crs_wear.lut", "P"]
+   },
+   "REAR": {
+    "NAME": ["Nankang CR-S", "O"],
+    "SHORT_NAME": ["CRS", "P"],
+    "TYPE_HINT": ["SEMISLICK", "P"],
+    "WIDTH": [0.215, "O"],
+    "RADIUS": ["@tyre_radius", "C"],
+    "RIM_RADIUS": [0.236, "M"],
+    "FLEX": [0, "S:RAC"],
+    "XMU": [0, "S:RAC"],
+    "ANGULAR_INERTIA": [1.1, "E"],
+    "RATE": [265000, "E"],
+    "DAMP": [500, "E"],
+    "FZ0": [3000, "E"],
+    "DX_REF": [1.36, "E"],
+    "DY_REF": [1.34, "E"],
+    "LS_EXPX": [0.88, "E"],
+    "LS_EXPY": [0.85, "E"],
+    "FRICTION_LIMIT_ANGLE": [7, "E"],
+    "FLEX_GAIN": [0.06, "E"],
+    "FALLOFF_LEVEL": [0.86, "E"],
+    "FALLOFF_SPEED": [2.5, "E"],
+    "CX_MULT": [1, "E"],
+    "RADIUS_ANGULAR_K": [0, "P"],
+    "BRAKE_DX_MOD": [0.02, "E"],
+    "COMBINED_FACTOR": [2, "E"],
+    "SPEED_SENSITIVITY": [0.003, "E"],
+    "RELAXATION_LENGTH": [0.1, "E"],
+    "CAMBER_GAIN": [0.12, "E"],
+    "DCAMBER_0": [1.35, "E"],
+    "DCAMBER_1": [-13, "E"],
+    "ROLLING_RESISTANCE_0": [13.5, "E"],
+    "ROLLING_RESISTANCE_1": [0.0009, "E"],
+    "ROLLING_RESISTANCE_SLIP": [4000, "E"],
+    "PRESSURE_STATIC": [26, "E"],
+    "PRESSURE_IDEAL": [32, "E"],
+    "PRESSURE_SPRING_GAIN": [8000, "E"],
+    "PRESSURE_FLEX_GAIN": [0.4, "E"],
+    "PRESSURE_RR_GAIN": [0.5, "E"],
+    "PRESSURE_D_GAIN": [0.005, "E"],
+    "WEAR_CURVE": ["crs_wear.lut", "P"]
+   },
+   "THERMAL_FRONT": {
+    "SURFACE_TRANSFER": [0.012, "E"],
+    "PATCH_TRANSFER": [0.0003, "E"],
+    "CORE_TRANSFER": [0.0005, "E"],
+    "INTERNAL_CORE_TRANSFER": [0.004, "E"],
+    "FRICTION_K": [0.06, "E"],
+    "ROLLING_K": [0.2, "E"],
+    "SURFACE_ROLLING_K": [1, "E"],
+    "COOL_FACTOR": [2.5, "E"],
+    "GRAIN_GAMMA": [1, "E"],
+    "GRAIN_GAIN": [0.3, "E"],
+    "BLISTER_GAMMA": [1, "E"],
+    "BLISTER_GAIN": [0.3, "E"],
+    "PERFORMANCE_CURVE": ["crs_temp.lut", "P"]
+   },
+   "THERMAL_REAR": {
+    "SURFACE_TRANSFER": [0.012, "E"],
+    "PATCH_TRANSFER": [0.0003, "E"],
+    "CORE_TRANSFER": [0.0005, "E"],
+    "INTERNAL_CORE_TRANSFER": [0.004, "E"],
+    "FRICTION_K": [0.06, "E"],
+    "ROLLING_K": [0.2, "E"],
+    "SURFACE_ROLLING_K": [1, "E"],
+    "COOL_FACTOR": [2.5, "E"],
+    "GRAIN_GAMMA": [1, "E"],
+    "GRAIN_GAIN": [0.3, "E"],
+    "BLISTER_GAMMA": [1, "E"],
+    "BLISTER_GAIN": [0.3, "E"],
+    "PERFORMANCE_CURVE": ["crs_temp.lut", "P"]
+   }
+  },
+  "brakes.ini": {
+   "HEADER": {
+    "VERSION": [1, "S:RAC"]
+   },
+   "DATA": {
+    "MAX_TORQUE": [2600, "E"],
+    "FRONT_SHARE": [0.74, "E"],
+    "HANDBRAKE_TORQUE": [1500, "E"],
+    "COCKPIT_ADJUSTABLE": [0, "P"],
+    "ADJUST_STEP": [0.5, "P"]
+   },
+   "DISCS_GRAPHICS": {
+    "DISC_LF": ["@disc:LF", "C"],
+    "DISC_RF": ["@disc:RF", "C"],
+    "DISC_LR": ["@disc:LR", "C"],
+    "DISC_RR": ["@disc:RR", "C"],
+    "FRONT_MAX_GLOW": [20, "E"],
+    "REAR_MAX_GLOW": [10, "E"],
+    "LAG_HOT": [0.99, "E"],
+    "LAG_COOL": [0.995, "E"]
+   }
+  },
+  "electronics.ini": {
+   "ABS": {
+    "SLIP_RATIO_LIMIT": [0.12, "E"],
+    "CURVE": ["", "P"],
+    "PRESENT": [1, "O"],
+    "ACTIVE": [1, "E"],
+    "RATE_HZ": [100, "E"]
+   },
+   "TRACTION_CONTROL": {
+    "SLIP_RATIO_LIMIT": [0.12, "E"],
+    "CURVE": ["", "P"],
+    "PRESENT": [1, "E"],
+    "ACTIVE": [0, "E"],
+    "RATE_HZ": [100, "E"],
+    "MIN_SPEED_KMH": [0, "E"]
+   }
+  },
+  "aero.ini": {
+   "HEADER": {
+    "VERSION": [3, "S:RAC"]
+   },
+   "WING_0": {
+    "NAME": ["BODY", "P"],
+    "CHORD": [1.2, "E"],
+    "SPAN": [1.683, "E"],
+    "POSITION": ["0, 0, 0", "E"],
+    "LUT_AOA_CL": ["body_cl.lut", "P"],
+    "LUT_GH_CL": ["", "S:RAC"],
+    "CL_GAIN": [1, "S:RAC"],
+    "LUT_AOA_CD": ["body_cd.lut", "P"],
+    "LUT_GH_CD": ["", "S:RAC"],
+    "CD_GAIN": [1, "S:RAC"],
+    "ANGLE": [0, "P"],
+    "ZONE_FRONT_CL": [0, "P"],
+    "ZONE_FRONT_CD": [0, "P"],
+    "ZONE_REAR_CL": [0, "P"],
+    "ZONE_REAR_CD": [0, "P"],
+    "ZONE_LEFT_CL": [0, "P"],
+    "ZONE_LEFT_CD": [0, "P"],
+    "ZONE_RIGHT_CL": [0, "P"],
+    "ZONE_RIGHT_CD": [0, "P"],
+    "YAW_CL_GAIN": [0, "P"]
+   },
+   "WING_1": {
+    "NAME": ["FRONT", "P"],
+    "CHORD": [1, "E"],
+    "SPAN": [1, "E"],
+    "POSITION": ["0, -0.25, 0.91", "E"],
+    "LUT_AOA_CL": ["front_cl.lut", "P"],
+    "LUT_GH_CL": ["", "S:RAC"],
+    "CL_GAIN": [1, "S:RAC"],
+    "LUT_AOA_CD": ["front_cd.lut", "P"],
+    "LUT_GH_CD": ["", "S:RAC"],
+    "CD_GAIN": [1, "S:RAC"],
+    "ANGLE": [0, "P"],
+    "ZONE_FRONT_CL": [0, "P"],
+    "ZONE_FRONT_CD": [0, "P"],
+    "ZONE_REAR_CL": [0, "P"],
+    "ZONE_REAR_CD": [0, "P"],
+    "ZONE_LEFT_CL": [0, "P"],
+    "ZONE_LEFT_CD": [0, "P"],
+    "ZONE_RIGHT_CL": [0, "P"],
+    "ZONE_RIGHT_CD": [0, "P"],
+    "YAW_CL_GAIN": [0, "P"]
+   },
+   "WING_2": {
+    "NAME": ["REAR_GP2", "P"],
+    "CHORD": [1, "E"],
+    "SPAN": [1, "E"],
+    "POSITION": ["0, 0.55, -1.75", "E"],
+    "LUT_AOA_CL": ["rear_cl.lut", "P"],
+    "LUT_GH_CL": ["", "S:RAC"],
+    "CL_GAIN": [1, "S:RAC"],
+    "LUT_AOA_CD": ["rear_cd.lut", "P"],
+    "LUT_GH_CD": ["", "S:RAC"],
+    "CD_GAIN": [1, "S:RAC"],
+    "ANGLE": [0, "P"],
+    "ZONE_FRONT_CL": [0, "P"],
+    "ZONE_FRONT_CD": [0, "P"],
+    "ZONE_REAR_CL": [0, "P"],
+    "ZONE_REAR_CD": [0, "P"],
+    "ZONE_LEFT_CL": [0, "P"],
+    "ZONE_LEFT_CD": [0, "P"],
+    "ZONE_RIGHT_CL": [0, "P"],
+    "ZONE_RIGHT_CD": [0, "P"],
+    "YAW_CL_GAIN": [0, "P"]
+   }
+  },
+  "colliders.ini": {
+   "COLLIDER_0": {
+    "CENTRE": ["@floor_centre", "C"],
+    "SIZE": ["1.50, 0.04, 3.40", "E"]
+   }
+  },
+  "setup.ini": {
+   "DISPLAY_METHOD": {
+    "SHOW_CLICKS": [0, "P"]
+   },
+   "GEARS": {
+    "USE_GEARSET": [0, "P"]
+   },
+   "PRESSURE_LF": {
+    "NAME": ["Pressure LF", "P"],
+    "TAB": ["TYRES", "P"],
+    "POS_X": [0, "P"],
+    "POS_Y": [0, "P"],
+    "MIN": [22, "E"],
+    "MAX": [36, "E"],
+    "STEP": [1, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_LF_PRESSURE", "P"]
+   },
+   "SPRING_RATE_LF": {
+    "NAME": ["Spring LF", "P"],
+    "TAB": ["SUSPENSIONS", "P"],
+    "POS_X": [0, "P"],
+    "POS_Y": [0, "P"],
+    "MIN": [80, "E"],
+    "MAX": [100, "E"],
+    "STEP": [10, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_LF_SPRING", "P"]
+   },
+   "DAMP_BUMP_LF": {
+    "NAME": ["Damper rebound LF", "P"],
+    "TAB": ["DAMPERS", "P"],
+    "POS_X": [0, "P"],
+    "POS_Y": [2, "P"],
+    "MIN": [6000, "E"],
+    "MAX": [10000, "E"],
+    "STEP": [500, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_DAMP_REBOUND", "P"]
+   },
+   "DAMP_REBOUND_LF": {
+    "NAME": ["Damper bump LF", "P"],
+    "TAB": ["DAMPERS", "P"],
+    "POS_X": [0, "P"],
+    "POS_Y": [0, "P"],
+    "MIN": [4000, "E"],
+    "MAX": [7000, "E"],
+    "STEP": [500, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_DAMP_BUMP", "P"]
+   },
+   "PRESSURE_RF": {
+    "NAME": ["Pressure RF", "P"],
+    "TAB": ["TYRES", "P"],
+    "POS_X": [1, "P"],
+    "POS_Y": [0, "P"],
+    "MIN": [22, "E"],
+    "MAX": [36, "E"],
+    "STEP": [1, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_RF_PRESSURE", "P"]
+   },
+   "SPRING_RATE_RF": {
+    "NAME": ["Spring RF", "P"],
+    "TAB": ["SUSPENSIONS", "P"],
+    "POS_X": [1, "P"],
+    "POS_Y": [0, "P"],
+    "MIN": [80, "E"],
+    "MAX": [100, "E"],
+    "STEP": [10, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_RF_SPRING", "P"]
+   },
+   "DAMP_BUMP_RF": {
+    "NAME": ["Damper rebound RF", "P"],
+    "TAB": ["DAMPERS", "P"],
+    "POS_X": [1, "P"],
+    "POS_Y": [2, "P"],
+    "MIN": [6000, "E"],
+    "MAX": [10000, "E"],
+    "STEP": [500, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_DAMP_REBOUND", "P"]
+   },
+   "DAMP_REBOUND_RF": {
+    "NAME": ["Damper bump RF", "P"],
+    "TAB": ["DAMPERS", "P"],
+    "POS_X": [1, "P"],
+    "POS_Y": [0, "P"],
+    "MIN": [4000, "E"],
+    "MAX": [7000, "E"],
+    "STEP": [500, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_DAMP_BUMP", "P"]
+   },
+   "PRESSURE_LR": {
+    "NAME": ["Pressure LR", "P"],
+    "TAB": ["TYRES", "P"],
+    "POS_X": [0, "P"],
+    "POS_Y": [1, "P"],
+    "MIN": [22, "E"],
+    "MAX": [36, "E"],
+    "STEP": [1, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_LR_PRESSURE", "P"]
+   },
+   "SPRING_RATE_LR": {
+    "NAME": ["Spring LR", "P"],
+    "TAB": ["SUSPENSIONS", "P"],
+    "POS_X": [0, "P"],
+    "POS_Y": [1, "P"],
+    "MIN": [50, "E"],
+    "MAX": [66, "E"],
+    "STEP": [8, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_LR_SPRING", "P"]
+   },
+   "DAMP_BUMP_LR": {
+    "NAME": ["Damper bump LR", "P"],
+    "TAB": ["DAMPERS", "P"],
+    "POS_X": [0, "P"],
+    "POS_Y": [1, "P"],
+    "MIN": [2400, "E"],
+    "MAX": [4400, "E"],
+    "STEP": [200, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_DAMP_BUMP", "P"]
+   },
+   "DAMP_REBOUND_LR": {
+    "NAME": ["Damper rebound LR", "P"],
+    "TAB": ["DAMPERS", "P"],
+    "POS_X": [0, "P"],
+    "POS_Y": [3, "P"],
+    "MIN": [3800, "E"],
+    "MAX": [5800, "E"],
+    "STEP": [200, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_DAMP_REBOUND", "P"]
+   },
+   "PRESSURE_RR": {
+    "NAME": ["Pressure RR", "P"],
+    "TAB": ["TYRES", "P"],
+    "POS_X": [1, "P"],
+    "POS_Y": [1, "P"],
+    "MIN": [22, "E"],
+    "MAX": [36, "E"],
+    "STEP": [1, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_RR_PRESSURE", "P"]
+   },
+   "SPRING_RATE_RR": {
+    "NAME": ["Spring RR", "P"],
+    "TAB": ["SUSPENSIONS", "P"],
+    "POS_X": [1, "P"],
+    "POS_Y": [1, "P"],
+    "MIN": [50, "E"],
+    "MAX": [66, "E"],
+    "STEP": [8, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_RR_SPRING", "P"]
+   },
+   "DAMP_BUMP_RR": {
+    "NAME": ["Damper bump RR", "P"],
+    "TAB": ["DAMPERS", "P"],
+    "POS_X": [1, "P"],
+    "POS_Y": [1, "P"],
+    "MIN": [2400, "E"],
+    "MAX": [4400, "E"],
+    "STEP": [200, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_DAMP_BUMP", "P"]
+   },
+   "DAMP_REBOUND_RR": {
+    "NAME": ["Damper rebound RR", "P"],
+    "TAB": ["DAMPERS", "P"],
+    "POS_X": [1, "P"],
+    "POS_Y": [3, "P"],
+    "MIN": [3800, "E"],
+    "MAX": [5800, "E"],
+    "STEP": [200, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_DAMP_REBOUND", "P"]
+   },
+   "ARB_REAR": {
+    "NAME": ["Rear anti roll bar", "P"],
+    "TAB": ["SUSPENSIONS", "P"],
+    "POS_X": [0, "P"],
+    "POS_Y": [2, "P"],
+    "MIN": [16000, "E"],
+    "MAX": [24000, "E"],
+    "STEP": [4000, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_REAR_ARB", "P"]
+   },
+   "FRONT_BIAS": {
+    "NAME": ["Front brake bias", "P"],
+    "TAB": ["BRAKES", "P"],
+    "POS_X": [0, "P"],
+    "POS_Y": [0, "P"],
+    "MIN": [65, "E"],
+    "MAX": [80, "E"],
+    "STEP": [1, "E"],
+    "SHOW_CLICKS": [0, "P"],
+    "HELP": ["HELP_FRONT_BIAS", "P"]
+   }
+  },
+  "ai.ini": {
+   "HEADER": {
+    "VERSION": [1, "S:RAC"]
+   },
+   "GEARS": {
+    "UP": [6500, "E"],
+    "DOWN": [4500, "E"],
+    "SLIP_THRESHOLD": [0.95, "E"],
+    "GAS_CUTOFF_TIME": [0.28, "E"]
+   },
+   "PEDALS": {
+    "GASGAIN": [1, "P"],
+    "BRAKE_HINT": [1, "P"],
+    "TRAIL_HINT": [1, "P"]
+   },
+   "UNDERSTEER": {
+    "HINT": [1, "P"]
+   },
+   "TYRES": {
+    "HINT": [1, "P"]
+   },
+   "PHYSICS_HINTS": {
+    "AERO_HINT": [1, "P"]
+   }
+  },
+  "fuel_cons.ini": {
+   "FUEL_EVAL": {
+    "KM_PER_LITER": [2.8, "E"]
+   }
+  },
+  "damage.ini": {
+   "DAMAGE": {
+    "INITIAL_LEVEL": [0, "P"],
+    "GLASS_THRESHOLD": [40, "E"]
+   },
+   "OSCILLATIONS": {
+    "ENABLED": [0, "P"]
+   }
+  },
+  "lods.ini": {
+   "COCKPIT_HR": {
+    "DISTANCE_SWITCH": [6, "E"]
+   },
+   "LOD_0": {
+    "FILE": ["@lod:0", "C"],
+    "IN": [0, "P"],
+    "OUT": ["@lodout:0", "C"]
+   },
+   "LOD_1": {
+    "FILE": ["@lod:1", "C"],
+    "IN": [70, "P"],
+    "OUT": [2000, "P"]
+   }
+  },
+  "cameras.ini": {
+   "CAMERA_0": {
+    "POSITION": ["0, 1.60, -0.60", "E"],
+    "FORWARD": ["0, -0.14, 0.99", "E"],
+    "UP": ["0, 1, 0", "P"],
+    "FOV": [56, "E"],
+    "EXPOSURE": [30, "E"],
+    "EXTERNAL_SOUND": [0, "P"]
+   },
+   "CAMERA_1": {
+    "POSITION": ["1.10, 0.55, 0.20", "E"],
+    "FORWARD": ["-0.10, -0.05, 0.99", "E"],
+    "UP": ["0, 1, 0", "P"],
+    "FOV": [60, "E"],
+    "EXPOSURE": [30, "E"],
+    "EXTERNAL_SOUND": [1, "P"]
+   }
+  },
+  "dash_cam.ini": {
+   "DASH_CAM": {
+    "POS": ["0, 1.12, 0.25", "E"],
+    "EXP": [30, "E"]
+   }
+  },
+  "driver3d.ini": {
+   "MODEL": {
+    "__comment": "The figure comes from the game. driver_base_pos.knh hides it: there is no seated pose yet.",
+    "NAME": ["driver", "P"],
+    "POSITION": ["0, 0, 0", "P"]
+   },
+   "STEER_ANIMATION": {
+    "NAME": ["steer.ksanim", "S:LABS"],
+    "LOCK": [432, "S:BMW-CA"]
+   },
+   "SHIFT_ANIMATION": {
+    "BLEND_TIME": [120, "E"],
+    "POSITIVE_TIME": [120, "E"],
+    "STATIC_TIME": [80, "E"],
+    "NEGATIVE_TIME": [150, "E"],
+    "PRELOAD_RPM": [6500, "E"],
+    "INVERT_SHIFTING_HANDS": [0, "P"]
+   }
+  },
+  "analog_instruments.ini": {
+   "HEADER": {
+    "VERSION": [2, "P"]
+   },
+   "RPM_INDICATOR": {
+    "OBJECT_NAME": ["ARROW_RPM", "P"],
+    "ZERO": [-104, "E"],
+    "STEP": [0.026, "E"],
+    "MIN_VALUE": [0, "P"]
+   },
+   "SPEED_INDICATOR": {
+    "OBJECT_NAME": ["ARROW_SPEED", "P"],
+    "ZERO": [-128.9, "E"],
+    "STEP": [0.921, "E"],
+    "MIN_VALUE": [0, "P"]
+   }
+  },
+  "lights.ini": {
+   "HEADER": {
+    "VERSION": [3, "S:RAC"]
+   },
+   "BRAKE_0": {
+    "NAME": ["BRAKE_L", "P"],
+    "COLOR": ["40, 0, 0", "E"],
+    "OFF_COLOR": ["0, 0, 0", "P"]
+   },
+   "BRAKE_1": {
+    "NAME": ["BRAKE_R", "P"],
+    "COLOR": ["40, 0, 0", "E"],
+    "OFF_COLOR": ["0, 0, 0", "P"]
+   },
+   "LIGHT_0": {
+    "NAME": ["LOW_BEAM_L", "P"],
+    "COLOR": ["25, 25, 22", "E"],
+    "OFF_COLOR": ["0, 0, 0", "P"]
+   },
+   "LIGHT_1": {
+    "NAME": ["LOW_BEAM_R", "P"],
+    "COLOR": ["25, 25, 22", "E"],
+    "OFF_COLOR": ["0, 0, 0", "P"]
+   },
+   "LIGHT_2": {
+    "NAME": ["TAIL_L", "P"],
+    "COLOR": ["8, 0, 0", "E"],
+    "OFF_COLOR": ["0, 0, 0", "P"]
+   },
+   "LIGHT_3": {
+    "NAME": ["TAIL_R", "P"],
+    "COLOR": ["8, 0, 0", "E"],
+    "OFF_COLOR": ["0, 0, 0", "P"]
+   }
+  },
+  "mirrors.ini": {
+   "MIRROR_0": {
+    "NAME": ["MIRROR_L", "P"]
+   },
+   "MIRROR_1": {
+    "NAME": ["MIRROR_C", "P"]
+   },
+   "MIRROR_2": {
+    "NAME": ["MIRROR_R", "P"]
+   }
+  },
+  "sounds.ini": {
+   "ENGINE": {
+    "POSITION": ["FRONT", "P"]
+   },
+   "BACKFIRE": {
+    "MAXGAS": [0.4, "E"],
+    "MINRPM": [3000, "E"],
+    "MAXRPM": [7500, "E"],
+    "TRIGGERGAS": [0.8, "E"]
+   }
+  },
+  "ambient_shadows.ini": {
+   "SETTINGS": {
+    "WIDTH": ["@shadow_half_width", "C"],
+    "LENGTH": ["@shadow_half_length", "C"]
+   }
+  }
+ },
+ "ext_config": {
+  "AUDIO_REDIRECT": {
+   "CARS": ["abarth500, alfa_romeo_giulietta_qv", "S:CSP audio redirect"]
+  },
+  "EMISSIVE_HIGHBEAM_0": {
+   "NAME": ["HIGH_BEAM_L, HIGH_BEAM_R", "P"],
+   "COLOR": ["40, 40, 36", "E"]
+  },
+  "EMISSIVE_REVERSE_0": {
+   "NAME": ["REVERSE_R", "P"],
+   "COLOR": ["20, 20, 20", "E"]
+  },
+  "EMISSIVE_TURNSIGNAL_LEFT_0": {
+   "NAME": ["INDICATOR_LF, INDICATOR_LS", "P"],
+   "COLOR": ["30, 12, 0", "E"]
+  },
+  "EMISSIVE_TURNSIGNAL_RIGHT_0": {
+   "NAME": ["INDICATOR_RF, INDICATOR_RS", "P"],
+   "COLOR": ["30, 12, 0", "E"]
+  },
+  "LIGHT_HEADLIGHT_0": {
+   "POSITION": ["0, 0.65, 1.75", "E"],
+   "MIRROR": [0.6, "E"],
+   "DIRECTION": ["0, -0.05, 1", "E"],
+   "SPOT": [60, "E"],
+   "RANGE": [120, "E"],
+   "COLOR": ["1, 0.95, 0.85, 10", "E"]
+  }
+ }
+}

@@ -1,0 +1,22 @@
+# Build output and release archives
+build/
+dist/
+*.kn5
+*.zip
+*.sha256
+
+# Never in this project
+refs/
+data.acd
+*.bank
+GUIDs.txt
+dossier*
+.env
+.env.*
+
+# Local
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store

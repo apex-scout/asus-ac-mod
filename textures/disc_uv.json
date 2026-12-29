@@ -1,0 +1,99 @@
+{
+  "about": "How the car builder maps the disc pictures. Made by tools/tyre.mjs, which exports discUv(points, corner, swatch) with exactly this rule.",
+  "warning": "Replace the UVs that come with the brake files: those do not follow the roll of the disc, so the painted grooves would not lie on the modelled ones.",
+  "points": "x, y, z in metres from the hub centre in car directions, camber already removed.",
+  "rule": [
+    "a = (z cos(roll) + y sin(roll)) / sheet",
+    "b = (y cos(roll) - z sin(roll)) / sheet",
+    "swept: u = 0.5 + a, v = 0.5 + b",
+    "swatch: u = swatch u + a x swatchScale, v = swatch v + b x swatchScale",
+    "v runs down the picture. The same rule on the left and right side: the grooves are handed on the car too."
+  ],
+  "sheet": 0.34,
+  "roll": {
+    "fl": 90.4,
+    "fr": -12.4,
+    "rl": -15,
+    "rr": 5
+  },
+  "swatch": {
+    "rust": [
+      0.06,
+      0.06
+    ],
+    "hat": [
+      0.94,
+      0.06
+    ],
+    "groove": [
+      0.06,
+      0.94
+    ],
+    "steel": [
+      0.94,
+      0.94
+    ]
+  },
+  "swatchScale": 0.08,
+  "pieces": {
+    "front": {
+      "disc": "swept",
+      "grooves": "swatch groove",
+      "disc_ring": "swept, or keep it on EXT_Metal"
+    },
+    "rear": {
+      "disc": "swept",
+      "rust": "swatch rust",
+      "hat": "swatch hat",
+      "face": "swatch hat"
+    }
+  },
+  "shader": "ksBrakeDisc",
+  "materials": {
+    "EXT_Disc_F": {
+      "txDiffuse": [
+        "disc_front.dds",
+        0
+      ],
+      "txNormal": [
+        "disc_front_nm.dds",
+        1
+      ],
+      "txGlow": [
+        "disc_glow.dds",
+        2
+      ],
+      "txBlur": [
+        "disc_front_blur.dds",
+        3
+      ],
+      "txNormalBlur": [
+        "disc_front_nm.dds",
+        4
+      ]
+    },
+    "EXT_Disc_R": {
+      "txDiffuse": [
+        "disc_rear.dds",
+        0
+      ],
+      "txNormal": [
+        "disc_rear_nm.dds",
+        1
+      ],
+      "txGlow": [
+        "disc_glow.dds",
+        2
+      ],
+      "txBlur": [
+        "disc_rear_blur.dds",
+        3
+      ],
+      "txNormalBlur": [
+        "disc_rear_nm.dds",
+        4
+      ]
+    }
+  },
+  "normalMap": "red leans toward -u, green leans up in the picture. Made for tangent = -dP/du (the project rule) and the shader rule normal = red x T + green x cross(T, N) + blue x N. Not seen in the game yet. If raised letters look pressed in, turn RED or GREEN in tools/tyre.mjs. The disc normal picture has rings only, so it is also its own blur picture and works on both sides."
+}
