@@ -1,6 +1,6 @@
 # ASUS, a Mini JCW track car for Assetto Corsa
 
-**Beta. This version runs in the game, tried by one person so far. More testers are welcome.** It is built and checked on a Mac, without Assetto Corsa. It can still have faults. If you try it, [tell us what happened](TESTING.md).
+**Beta. This version runs in the game, tested by [Kyrex](https://kyrex.me/). More testers are welcome.** It is built and checked on a Mac, without Assetto Corsa. It can still have faults. If you try it, [tell us what happened](TESTING.md).
 
 ![The car in its livery, seen from the front left](docs/asus.jpg)
 
@@ -81,6 +81,11 @@ Some steps are not part of the build, because they need files that are not publi
 | `node tools/tyre.mjs` | `mesh/tyre.glb`, tyre and disc pictures | Nothing private, but the fonts that come with macOS |
 
 If you change a painted body panel in `mesh/`, the build stops until the livery is baked again.
+
+## Credits
+
+- **Testing in Assetto Corsa:** [Kyrex](https://kyrex.me/)
+- **Engine and car sound:** [No Hesi](https://nohesi.gg), used with their permission
 
 ## Licences
 

@@ -1,6 +1,6 @@
 # Testing the car
 
-Thank you. **This version runs in the game, tried by one person so far. More testers are welcome.** This is a beta (0.1.1), so a fault you find is a useful result.
+Thank you. **This version runs in the game, tested by [Kyrex](https://kyrex.me/). More testers are welcome.** This is a beta (0.1.1), so a fault you find is a useful result.
 
 ## Before you start
 
