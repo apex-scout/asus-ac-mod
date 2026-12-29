@@ -1,6 +1,6 @@
 # Testing the car
 
-Thank you. **Earlier builds were tried in the game. The first crashed and the next could not leave the pits. Both faults are fixed here, but this exact version still needs its first test.** This is a beta (0.1.1), so a crash on the first try is still a useful result.
+Thank you. **This version runs in the game, tried by one person so far. More testers are welcome.** This is a beta (0.1.1), so a fault you find is a useful result.
 
 ## Before you start
 

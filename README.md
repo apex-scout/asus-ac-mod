@@ -1,6 +1,6 @@
 # ASUS, a Mini JCW track car for Assetto Corsa
 
-**Beta. Earlier builds were tried in the game. The first crashed and the next could not leave the pits. Both faults are fixed here, but this exact version still needs its first test.** It is built and checked on a Mac, without Assetto Corsa. It may still fail, and it may drive wrong. If you try it, [tell us what happened](TESTING.md).
+**Beta. This version runs in the game, tried by one person so far. More testers are welcome.** It is built and checked on a Mac, without Assetto Corsa. It can still have faults. If you try it, [tell us what happened](TESTING.md).
 
 ![The car in its livery, seen from the front left](docs/asus.jpg)
 
@@ -28,7 +28,7 @@ To remove it, delete `content/cars/asus_mini_jcw_r56` in the game folder.
 
 ## Known limits
 
-- Little is proven in the game: earlier builds load, and that is all we know. Not confirmed yet: paint and glass, lamps, mirrors, needle and steering wheel direction, sound, force feedback and handling.
+- It runs in the game, but these have not been checked one by one: paint and glass, lamps, mirrors, needle and steering wheel direction, sound, force feedback and handling.
 - No driver figure, and no hands on the wheel. The game needs a driver file, so the mod has one that hides the figure: a seated pose is not made yet. Doors and bonnet do not open. No engine under the bonnet.
 - No body damage, dirt or working wipers.
 - The sound is that of the No Hesi Mini JCW GP, with the same sound identifiers. If one of the two cars goes silent, do not use both in the same session.
