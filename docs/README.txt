@@ -1,6 +1,5 @@
 ASUS, a Mini JCW R56 track car for Assetto Corsa
-BETA. Earlier builds were tried in the game. The first crashed, the next could not leave the
-pits. Both faults are fixed here, but this exact version still needs its first test.
+BETA. It runs in the game and still needs more testing. Game testing by Kyrex (kyrex.me).
 
 You need
   Assetto Corsa on a Windows PC

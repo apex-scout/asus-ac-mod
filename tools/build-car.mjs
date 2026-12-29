@@ -79,6 +79,19 @@ function finish(g, info) {
 }
 const glassParent = (parent, part) => (parent === 'CABIN' || parent === 'GLASS_IN' ? 'GLASS_IN' : parent === 'GLASS_OUT' ? 'GLASS_OUT' : 'LAMPS');
 
+/** The front hubs steer, the arms, the drive shaft and the cooling ducts beside them do not. In the source they are one part.
+ *  A loose piece that reaches further in than this distance from the middle of the car hangs on the body. */
+const BODY_SIDE = 0.525;
+export function steering(g) {
+  const n = g.P.length / 3, up = Int32Array.from({ length: n }, (_, i) => i), first = new Map(), inner = new Map();
+  const find = (i) => { while (up[i] !== i) i = up[i] = up[up[i]]; return i; };
+  for (let i = 0; i < n; i++) { const k = at(g.P, i).map((v) => Math.round(v * 1e5)).join(); if (first.has(k)) up[find(i)] = find(first.get(k)); else first.set(k, i); }
+  for (let t = 0; t < g.I.length; t += 3) { up[find(g.I[t + 1])] = find(g.I[t]); up[find(g.I[t + 2])] = find(g.I[t]); }
+  for (const i of g.I) { const r = find(i); inner.set(r, Math.min(inner.get(r) ?? Infinity, Math.abs(g.P[i * 3]))); }
+  const turns = [], stays = [];
+  for (let t = 0; t < g.I.length; t += 3) (inner.get(find(g.I[t])) < BODY_SIDE ? stays : turns).push(g.I[t], g.I[t + 1], g.I[t + 2]);
+  return { turns: { ...g, I: Uint32Array.from(turns) }, stays: { ...g, I: Uint32Array.from(stays) } };
+}
 async function sources() {
   const all = { ...map.parts, ...map.added }, seen = new Set(), list = [];
   let tyre = null;
@@ -87,7 +100,12 @@ async function sources() {
     const info = all[g.part]?.nodes[g.node];
     if (!info) throw new Error('parts-map.json does not know ' + g.part + ' / ' + g.node);
     seen.add(g.part + '/' + g.node);
-    list.push([g, { group: all[g.part].group, parent: info.parent }]);
+    const group = all[g.part].group;
+    if (/^strut_f/.test(g.part)) {
+      const { turns, stays } = steering(g);
+      if (turns.I.length) list.push([turns, { group, parent: info.parent }]);
+      if (stays.I.length) list.push([stays, { group, parent: 'TRIM' }]);
+    } else list.push([g, { group, parent: info.parent }]);
   }
   const lost = Object.entries(all).flatMap(([p, v]) => Object.keys(v.nodes).map((n) => p + '/' + n)).filter((k) => !seen.has(k));
   if (lost.length || !tyre) throw new Error('in parts-map.json but not in mesh/: ' + (lost.join(', ') || 'tyre'));

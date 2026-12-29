@@ -1,6 +1,6 @@
 # ASUS, a Mini JCW track car for Assetto Corsa
 
-**Beta. This version runs in the game, tested by [Kyrex](https://kyrex.me/). More testers are welcome.** It is built and checked on a Mac, without Assetto Corsa. It can still have faults. If you try it, [tell us what happened](TESTING.md).
+**Beta. The mod runs in the game, tested by [Kyrex](https://kyrex.me/). More testers are welcome.** It is built and checked on a Mac, without Assetto Corsa. It can still have faults. If you try it, [tell us what happened](TESTING.md).
 
 ![The car in its livery, seen from the front left](docs/asus.jpg)
 
@@ -20,7 +20,7 @@ A car mod of one real car: a 2013 Mini John Cooper Works R56 built for track day
 
 ## Install
 
-1. Get `asus_mini_jcw_r56-v0.1.1-beta.zip` from the [releases page](https://github.com/apex-scout/asus-ac-mod/releases), or build it yourself (below).
+1. Get `asus_mini_jcw_r56-v0.1.2-beta.zip` from the [releases page](https://github.com/apex-scout/asus-ac-mod/releases), or build it yourself (below).
 2. Drag the ZIP onto the Content Manager window and confirm the install.
 3. Pick **MINI JCW R56 ASUS**.
 
@@ -31,6 +31,7 @@ To remove it, delete `content/cars/asus_mini_jcw_r56` in the game folder.
 - It runs in the game, but these have not been checked one by one: paint and glass, lamps, mirrors, needle and steering wheel direction, sound, force feedback and handling.
 - No driver figure, and no hands on the wheel. The game needs a driver file, so the mod has one that hides the figure: a seated pose is not made yet. Doors and bonnet do not open. No engine under the bonnet.
 - No body damage, dirt or working wipers.
+- At full steering lock the front tie rods let go of the hubs. You only see it from close behind the wheel.
 - The sound is that of the No Hesi Mini JCW GP, with the same sound identifiers. If one of the two cars goes silent, do not use both in the same session.
 - Which part of the tail lamp brakes is a guess. There are no rear indicators and no working rear fog lamp.
 - The oil gauge and the other small cabin displays do not move.

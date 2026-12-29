@@ -1,11 +1,11 @@
 # Testing the car
 
-Thank you. **This version runs in the game, tested by [Kyrex](https://kyrex.me/). More testers are welcome.** This is a beta (0.1.1), so a fault you find is a useful result.
+Thank you. **The mod runs in the game, tested by [Kyrex](https://kyrex.me/). More testers are welcome.** This is a beta (0.1.2), so a fault you find is a useful result.
 
 ## Before you start
 
 1. You need Content Manager and Custom Shaders Patch **0.2.6 or later**. Note your patch version (Content Manager, Settings, Custom Shaders Patch).
-2. Drag `asus_mini_jcw_r56-v0.1.1-beta.zip` onto the Content Manager window and confirm.
+2. Drag `asus_mini_jcw_r56-v0.1.2-beta.zip` onto the Content Manager window and confirm.
 3. For the first try, use Practice on a flat track that came with the game.
 
 ## Where the logs are

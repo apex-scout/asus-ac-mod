@@ -1,7 +1,7 @@
 {
   "name": "MINI JCW R56 ASUS",
   "brand": "MINI",
-  "description": "BETA: Earlier builds were tried in the game. The first crashed and the next could not leave the pits. Both faults are fixed here, but this exact version still needs its first test.<br><br>One real 2013 Mini John Cooper Works R56 built for track days, called ASUS after its number plate AS 33 US. GP2 rear wing and diffuser, carbon bonnet parts, half cage, two seats with harnesses.<br><br>Needs Custom Shaders Patch 0.2.6 or later.<br><br>Engine and car sound: No Hesi (nohesi.gg), used with their permission. Not covered by the licences of this project: do not reuse it.<br><br>Power and torque are the owner's figures on 98 octane with water-methanol injection. Weight is from corner scales, without driver.<br><br>Not made or approved by Kunos, BMW, MINI, ASUSTeK or any other company whose name is on the car.",
+  "description": "BETA: It runs in the game and still needs more testing. Game testing by Kyrex (kyrex.me).<br><br>One real 2013 Mini John Cooper Works R56 built for track days, called ASUS after its number plate AS 33 US. GP2 rear wing and diffuser, carbon bonnet parts, half cage, two seats with harnesses.<br><br>Needs Custom Shaders Patch 0.2.6 or later.<br><br>Engine and car sound: No Hesi (nohesi.gg), used with their permission. Not covered by the licences of this project: do not reuse it.<br><br>Power and torque are the owner's figures on 98 octane with water-methanol injection. Weight is from corner scales, without driver.<br><br>Not made or approved by Kunos, BMW, MINI, ASUSTeK or any other company whose name is on the car.",
   "tags": [
     "fwd",
     "turbo",
