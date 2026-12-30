@@ -1,11 +1,11 @@
 # Testing the car
 
-Thank you. **The mod runs in the game, tested by [Kyrex](https://kyrex.me/). More testers are welcome.** This is a beta (0.1.2), so a fault you find is a useful result.
+Thank you. **The mod runs in the game, tested by [Kyrex](https://kyrex.me/). More testers are welcome.** This is a beta (0.1.3), so a fault you find is a useful result.
 
 ## Before you start
 
 1. You need Content Manager and Custom Shaders Patch **0.2.6 or later**. Note your patch version (Content Manager, Settings, Custom Shaders Patch).
-2. Drag `asus_mini_jcw_r56-v0.1.2-beta.zip` onto the Content Manager window and confirm.
+2. Drag `asus_mini_jcw_r56-v0.1.3-beta.zip` onto the Content Manager window and confirm.
 3. For the first try, use Practice on a flat track that came with the game.
 
 ## Where the logs are
@@ -28,6 +28,7 @@ Logs can contain your Windows user name. Delete it from them before you post the
 | 3 | Look from outside | Wheels touch the ground, nothing floats, words are not mirrored | Picture from the side |
 | 4 | Listen: rev the engine, drive, change gear, make the tyres slide | Engine, turbo, gear and skid sounds follow the car | Say which one is missing or wrong, or "crash" |
 | 5 | Drive, turn left | The car goes left, the steering wheel in the car also turns left, all six gears work | Say what happens |
+| 5b | Turn the automatic gearbox on, full throttle from a standstill | It goes up through the gears and stays in each one | Say between which two gears it hops |
 | 6 | Full throttle in 3rd gear | The engine cuts at about 7,000 rpm | Write down the rpm |
 
 ## Part 2: the car

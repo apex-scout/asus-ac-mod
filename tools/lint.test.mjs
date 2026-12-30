@@ -45,6 +45,10 @@ test('a named table must exist', () => broken('tyres.ini', 'WEAR_CURVE=crs_wear.
 test('a gap in the wing numbers is an error', () => broken('aero.ini', '[WING_1]', '[WING_5]', /WING_1\] is missing/));
 test('the wheelbase must match the model', () => broken('suspensions.ini', 'WHEELBASE=2.492', 'WHEELBASE=2.467', /WHEELBASE is/));
 test('steering the wrong way is an error', () => broken('car.ini', 'STEER_RATIO=-14.1', 'STEER_RATIO=14.1', /wrong sign/));
+test('an automatic gearbox that hops between two gears is an error', () => {
+  broken('drivetrain.ini', 'DOWN=3500', 'DOWN=4500', /from 2 lands at 4526 rpm/);
+  broken('ai.ini', 'DOWN=3500', 'DOWN=4500', /from 2 lands at 4526 rpm/);
+});
 test('driver3d.ini without a pose is an error', () => {
   const dir = car();
   rmSync(join(dir, 'driver_base_pos.knh'));

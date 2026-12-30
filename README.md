@@ -20,7 +20,7 @@ A car mod of one real car: a 2013 Mini John Cooper Works R56 built for track day
 
 ## Install
 
-1. Get `asus_mini_jcw_r56-v0.1.2-beta.zip` from the [releases page](https://github.com/apex-scout/asus-ac-mod/releases), or build it yourself (below).
+1. Get `asus_mini_jcw_r56-v0.1.3-beta.zip` from the [releases page](https://github.com/apex-scout/asus-ac-mod/releases), or build it yourself (below).
 2. Drag the ZIP onto the Content Manager window and confirm the install.
 3. Pick **MINI JCW R56 ASUS**.
 

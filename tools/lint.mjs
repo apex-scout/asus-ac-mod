@@ -256,6 +256,17 @@ export function lintCar(dir, { config = loadConfig(), parts, readKn5 = kn5Reader
   const controls = files.get('car.ini')?.sections.get('CONTROLS'), ratio = Number(controls?.get('STEER_RATIO')) * Number(controls?.get('LINEAR_STEER_ROD_RATIO'));
   if (rod * ratio < 0) errors.push('car.ini: STEER_RATIO has the wrong sign for steering rods at z ' + rod);
 
+  // Automatic gearbox: a change up must land well above the revs that ask for a change down, or the box hops between two gears.
+  // From 2nd to 1st the game waits for much lower revs, so the change from 1st to 2nd is not at risk.
+  const gear = (n) => Number(files.get('drivetrain.ini')?.sections.get('GEARS')?.get(`GEAR_${n}`));
+  for (const [file, section] of [['drivetrain.ini', 'AUTO_SHIFTER'], ['ai.ini', 'GEARS']]) {
+    const shift = files.get(file)?.sections.get(section), up = Number(shift?.get('UP')), down = Number(shift?.get('DOWN'));
+    for (let n = 2; n < 6; n++) {
+      const landing = Math.round(up * gear(n + 1) / gear(n));
+      if (landing < down + 500) errors.push(`${file}: [${section}] a change up from ${n} lands at ${landing} rpm, too close to DOWN ${down}: the automatic gearbox would hop between two gears`);
+    }
+  }
+
   // agreement with the model
   const g = geometry(config, parts);
   const num = (file, section, key) => Number(files.get(file)?.sections.get(section)?.get(key));

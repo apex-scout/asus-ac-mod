@@ -216,7 +216,7 @@
    },
    "AUTO_SHIFTER": {
     "UP": [6500, "E"],
-    "DOWN": [4500, "E"],
+    "DOWN": [3500, "E"],
     "SLIP_THRESHOLD": [0.95, "E"],
     "GAS_CUTOFF_TIME": [0.28, "E"]
    },
@@ -227,7 +227,7 @@
     "LOCK_N": [1, "E"]
    },
    "DAMAGE": {
-    "RPM_WINDOW_K": [300, "E"]
+    "RPM_WINDOW_K": [100, "E"]
    }
   },
   "suspensions.ini": {
@@ -779,7 +779,7 @@
    },
    "GEARS": {
     "UP": [6500, "E"],
-    "DOWN": [4500, "E"],
+    "DOWN": [3500, "E"],
     "SLIP_THRESHOLD": [0.95, "E"],
     "GAS_CUTOFF_TIME": [0.28, "E"]
    },
